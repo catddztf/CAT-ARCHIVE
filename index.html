@@ -98,7 +98,7 @@ textarea[readonly]{margin:4px 0 10px;resize:vertical}
 .log>button img{width:100%;height:auto;max-height:70vh;aspect-ratio:auto;object-fit:contain;display:block;margin:auto}
 .game ul{text-align:left;margin:6px 0;padding-left:20px}
 .win .p{text-align:left;margin:6px 0 0}
-.like{color:#ff4d5e}
+.like>b{color:#ff4d5e}
 .stage .ph{background:none}
 </style>
 </head>
@@ -132,7 +132,7 @@ const main=$('main'),dlg=$('dialog');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const TYPES={chars:'CHARACTER',prompts:'PROMPT',logs:'LOGS'};
 const MEOWS=['야옹♡','오늘도 왔어?','조금만 더 쓰다듬어 줘','골골골…','좋은 프롬프트 찾았어?','츄르는 없어?','냥, 기분 좋아'];
-let D={about:{name:'집사',text:'자기소개를 적어 주세요.',img:''},sns:'X | https://x.com',accent:'#e0243a',tmpl:{prompt:'1girl, [캐릭터 특징], [머리], [눈], [의상]',negative:'lowres, bad anatomy'},chars:[],prompts:[],logs:[]};
+let D={about:{name:'집사',text:'자기소개를 적어 주세요.',img:''},sns:'X | https://x.com',accent:'#e0243a',tmpl:{prompt:'1girl, [캐릭터 특징], [머리], [눈]',outfit:'[상의], [하의], [신발], [장신구]',negative:'lowres, bad anatomy'},chars:[],prompts:[],logs:[]};
 const LINES='……왔구나.\n뒤는 돌아보지 마.\n오늘은 어떤 프롬프트를 찾아?\n계속 여기 있어 줄 거지?';
 let points=0;try{points=+localStorage.getItem('love')||0}catch{}
 function love(n){
@@ -176,8 +176,10 @@ function form(title,fields,save){
 }
 function edit(type,id){
  const old=D[type].find(x=>x.id===id)||(type==='chars'?{...D.tmpl}:{});
- const fields=[['title',type==='chars'?'캐릭터 이름':'제목','',old.title],['cat','카테고리','',old.cat],['img','대표 이미지','file']];
+ const fields=[['title',type==='chars'?'캐릭터 이름':'제목','',old.title],['cat','카테고리','',old.cat],['img',type==='chars'?'상세 화면 사진':'대표 이미지','file']];
+ if(type==='chars')fields.push(['thumb','목록 사진 (비워 두면 상세 사진 사용)','file']);
  if(type==='logs')fields.push(['text','채팅 로그','area',old.text]);
+ else if(type==='chars')fields.push(['prompt','외형 프롬프트','area',old.prompt],['outfit','의상 프롬프트','area',old.outfit],['negative','네거티브 프롬프트','area',old.negative]);
  else fields.push(['prompt','프롬프트','area',old.prompt],['negative','네거티브 프롬프트','area',old.negative]);
  if(type==='chars')fields.push(['intro','캐릭터 소개','area',old.intro]);
  if(type!=='prompts')fields.push(['more','추가 이미지 (여러 장 가능)','files']);
@@ -186,19 +188,20 @@ function edit(type,id){
   for(const [k,,t] of fields)if(t!=='file'&&t!=='files')item[k]=el[k].value.trim();
   if(!item.title)throw Error('이름이나 제목을 입력해 주세요');
   if(el.img.files[0])item.img=await upload(el.img.files[0]);
+  if(el.thumb?.files[0])item.thumb=await upload(el.thumb.files[0]);
   if(el.more){item.gallery=[...(item.gallery||[])];for(const f of el.more.files)item.gallery.push(await upload(f))}
   await commit({...D,[type]:id?D[type].map(x=>x.id===id?item:x):[...D[type],item]});
  });
 }
 function settings(){
- form('사이트 설정',[['name','내 이름','',D.about.name],['text','내 소개','area',D.about.text],['img','프로필 이미지','file'],['hero','메인 화면 캐릭터 사진','file'],['bg','메인 화면 배경 사진','file'],['lines','캐릭터 대사 (한 줄에 하나)','area',D.lines||LINES],['like','LIKE (한 줄에 하나)','area',D.like],['hate','HATE (한 줄에 하나)','area',D.hate],['meows','고양이 멘트 (한 줄에 하나)','area',D.meows||MEOWS.join('\n')],['sns','SNS 링크 (한 줄에 하나: 이름 | 주소)','area',D.sns],['accent','포인트 색 (빨강 #e0243a / 파랑 #1f5eff)','color',D.accent],['p','캐릭터 기본 프롬프트 양식','area',D.tmpl.prompt],['n','캐릭터 기본 네거티브 양식','area',D.tmpl.negative]],async el=>{
+ form('사이트 설정',[['name','내 이름','',D.about.name],['text','내 소개','area',D.about.text],['img','프로필 이미지','file'],['hero','메인 화면 캐릭터 사진','file'],['bg','메인 화면 배경 사진','file'],['lines','캐릭터 대사 (한 줄에 하나)','area',D.lines||LINES],['like','LIKE (한 줄에 하나)','area',D.like],['hate','HATE (한 줄에 하나)','area',D.hate],['meows','고양이 멘트 (한 줄에 하나)','area',D.meows||MEOWS.join('\n')],['sns','SNS 링크 (한 줄에 하나: 이름 | 주소)','area',D.sns],['accent','포인트 색 (빨강 #e0243a / 파랑 #1f5eff)','color',D.accent],['p','캐릭터 기본 외형 양식','area',D.tmpl.prompt],['o','캐릭터 기본 의상 양식','area',D.tmpl.outfit],['n','캐릭터 기본 네거티브 양식','area',D.tmpl.negative]],async el=>{
   const img=el.img.files[0]?await upload(el.img.files[0]):D.about.img;
   const hero=el.hero.files[0]?await upload(el.hero.files[0]):D.hero;
   const bg=el.bg.files[0]?await upload(el.bg.files[0]):D.bg;
-  await commit({...D,bg,hero,lines:el.lines.value,like:el.like.value,hate:el.hate.value,meows:el.meows.value,about:{name:el.name.value,text:el.text.value,img},sns:el.sns.value,accent:el.accent.value,tmpl:{prompt:el.p.value,negative:el.n.value}});
+  await commit({...D,bg,hero,lines:el.lines.value,like:el.like.value,hate:el.hate.value,meows:el.meows.value,about:{name:el.name.value,text:el.text.value,img},sns:el.sns.value,accent:el.accent.value,tmpl:{prompt:el.p.value,outfit:el.o.value,negative:el.n.value}});
  });
 }
-const boxes=x=>[['prompt','프롬프트'],['negative','네거티브']].filter(([k])=>x[k]).map(([k,l])=>`<div class="row"><b>${l}</b><button data-do="copy" data-k="${k}" data-id="${x.id}">복사</button></div><textarea readonly rows="6" aria-label="${l}">${esc(x[k])}</textarea>`).join('');
+const boxes=x=>[['prompt',D.chars.includes(x)?'외형 프롬프트':'프롬프트'],['outfit','의상 프롬프트'],['negative','네거티브']].filter(([k])=>x[k]).map(([k,l])=>`<div class="row"><b>${l}</b><button data-do="copy" data-k="${k}" data-id="${x.id}">복사</button></div><textarea readonly rows="6" aria-label="${l}">${esc(x[k])}</textarea>`).join('');
 const tools=(t,id)=>gh?`<div class="row"><button data-do="edit" data-t="${t}" data-id="${id}">수정</button><button data-do="del" data-t="${t}" data-id="${id}">삭제</button></div>`:'';
 
 const order=(t,id)=>gh?`<div class="row" style="justify-content:center"><button data-do="move" data-t="${t}" data-id="${id}" data-k="-1" aria-label="앞으로">◀</button><button data-do="move" data-t="${t}" data-id="${id}" data-k="1" aria-label="뒤로">▶</button></div>`:'';
@@ -216,7 +219,7 @@ function cards(type){
  const list=shown(type);
  $('#list').innerHTML=list.map(x=>type==='logs'
   ?`<div><div class="log"><button data-do="log" aria-label="${esc(x.title)} 로그 보기">${pic(x.img,x.title)}</button><div class="over" data-do="log" tabindex="0" hidden>${esc(x.text)}${(x.gallery||[]).map(g=>pic(g)).join('')}</div></div><h3>${esc(x.title)}</h3>${order(type,x.id)}${tools(type,x.id)}</div>`
-  :`<div><button class="card" style="width:100%" data-do="open" data-t="${type}" data-id="${x.id}">${pic(x.img,x.title)}<b>${esc(x.title)}</b></button>${order(type,x.id)}</div>`).join('')||`<p>보여 줄 항목이 없어요.${gh?' "새로 추가"를 눌러 주세요.':''}</p>`;
+  :`<div><button class="card" style="width:100%" data-do="open" data-t="${type}" data-id="${x.id}">${pic(x.thumb||x.img,x.title)}<b>${esc(x.title)}</b></button>${order(type,x.id)}</div>`).join('')||`<p>보여 줄 항목이 없어요.${gh?' "새로 추가"를 눌러 주세요.':''}</p>`;
 }
 function render(){
  document.documentElement.style.setProperty('--a',D.accent);
