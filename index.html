@@ -163,7 +163,7 @@ function form(title,fields,save){
  dlg.innerHTML=`<form><h3>${title}</h3>${fields.map(([k,l,t,v])=>`<label>${l}${t==='area'?`<textarea name="${k}" rows="4">${esc(v)}</textarea>`:`<input name="${k}" type="${t||'text'}" ${t==='file'?'accept="image/*"':t==='files'?'':`value="${esc(v)}"`}>`}</label>`.replace('type="files"','type="file" multiple accept="image/*"')).join('')}<div class="row"><button>저장</button><button type="button" data-do="close">취소</button></div><p role="alert"></p></form>`;
  const f=dlg.firstChild;
  f.onsubmit=async e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;f.querySelector('[role=alert]').textContent='저장 중…';
-  try{await save(f.elements);dlg.close()}catch(x){f.querySelector('[role=alert]').textContent=x.message+' · 토큰 권한을 확인하거나 새로고침 후 다시 시도해 주세요.';b.disabled=false}};
+  try{await save(f.elements);dlg.close()}catch(x){f.querySelector('[role=alert]').textContent=x.message+' · 다시 확인해 주세요.';b.disabled=false}};
  dlg.showModal();
 }
 function edit(type,id){
@@ -229,13 +229,39 @@ function render(){
   $('#q').oninput=e=>{query=e.target.value;cards(page)};cards(page);
  }
 }
+// 토큰은 비밀번호로 암호화해 이 브라우저에만 보관 (저장소에는 올라가지 않음)
+const VAULT='vault:'+location.pathname;
+const un=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0));
+async function keyOf(pw,salt){
+ const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
+ return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+}
+async function connect(info){
+ gh=info;
+ try{const r=await api('');if(!r.permissions?.push)throw Error('쓰기 권한이 없어요');await pull()}catch(e){gh=null;throw e}
+ sessionStorage.setItem('gh',JSON.stringify(gh));render();
+}
 function login(){
+ let v=null;try{v=JSON.parse(localStorage.getItem(VAULT))}catch{}
+ if(v){
+  form('관리자 로그인',[['pw','비밀번호','password','']],async el=>{
+   let info;
+   try{info=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:un(v.iv)},await keyOf(el.pw.value,un(v.salt)),un(v.data))))}
+   catch{throw Error('비밀번호가 맞지 않아요')}
+   await connect(info);
+  });
+  dlg.querySelector('.row').insertAdjacentHTML('beforeend','<button type="button" data-do="reset">토큰 다시 등록</button>');
+  return;
+ }
  const own=location.hostname.split('.')[0],seg=location.pathname.split('/')[1];
  const guess=location.hostname.endsWith('github.io')?`${own}/${seg&&!seg.includes('.')?seg:location.hostname}`:'';
- form('관리자 로그인',[['repo','저장소 (아이디/저장소이름)','',guess],['token','GitHub 토큰','password','']],async el=>{
-  gh={repo:el.repo.value.trim(),token:el.token.value.trim()};
-  try{const r=await api('');if(!r.permissions?.push)throw Error('쓰기 권한이 없어요');await pull()}catch(e){gh=null;throw e}
-  sessionStorage.setItem('gh',JSON.stringify(gh));render();
+ form('처음 한 번만 등록',[['repo','저장소 (아이디/저장소이름)','',guess],['token','GitHub 토큰','password',''],['pw','새 비밀번호 (8자 이상)','password','']],async el=>{
+  if(el.pw.value.length<8)throw Error('비밀번호는 8자 이상이어야 해요');
+  const info={repo:el.repo.value.trim(),token:el.token.value.trim()};
+  await connect(info);
+  const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+  const data=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},await keyOf(el.pw.value,salt),new TextEncoder().encode(JSON.stringify(info))));
+  localStorage.setItem(VAULT,JSON.stringify({salt:b64(salt),iv:b64(iv),data:b64(data)}));
  });
 }
 document.onclick=async e=>{
@@ -245,6 +271,7 @@ document.onclick=async e=>{
  const find=()=>[...D.chars,...D.prompts].find(x=>x.id===id);
  if(act==='close')dlg.close();
  if(act==='login')login();
+ if(act==='reset'){localStorage.removeItem(VAULT);dlg.close();login()}
  if(act==='logout'){gh=null;sessionStorage.removeItem('gh');render()}
  if(act==='settings')settings();
  if(act==='cat'){cat=id;render()}
