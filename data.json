@@ -1,0 +1,17 @@
+{
+ "about": {
+  "name": "먕함",
+  "text": "먕한 사람 | 성인\n\n아스란 이안 킹슬리 온리 드림\n맘찍 교류 ",
+  "img": ""
+ },
+ "sns": "X | https://x.com",
+ "accent": "#ff1f39",
+ "tmpl": {
+  "prompt": "1girl, [캐릭터 특징], [머리], [눈], [의상]",
+  "negative": "lowres, bad anatomy"
+ },
+ "chars": [],
+ "prompts": [],
+ "logs": [],
+ "lines": "……왔구나.\n나 보러 온 거야?\n오늘은 뭐 하러 왔어?\n계속 여기 있어 줄 거지?\n오늘도 재밌게 놀자♡"
+}
