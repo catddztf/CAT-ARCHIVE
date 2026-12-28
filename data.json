@@ -10,7 +10,18 @@
   "prompt": "",
   "negative": ""
  },
- "chars": [],
+ "chars": [
+  {
+   "prompt": "boy, solo, bishounen, 3::ethereal androgynous beauty::, 2::slim build, slender::, slender graceful body, 1.3::cool pale skin::, 1.1::delicate sharp facial features::, refined face, 1.1::sharp jawline::, 1.2::small face::, 1.3::short nose::, 1.3::vulnerable demeanor::, 2::tiny \\-shaped mouth, tiny mouth::, -0.5::ㅅ-shaped mouth::,  1.6::pale pink lip, soft cool-pink blush, blush nose::, expressionless, closed mouth, \n\n1.7::snow white eyes::, 0.7::tsurime::, sharp eyes, slightly upturned eyes, 0.8::big glossy watery eyes::, 0.6::narrow eyes::, 2::long eyelashes::, 1.3::aegyo sal::, 1.4::flushed eyelids::, crying with tears streaming eyes::,\n\n1.8::pitch black hair::, 3::center bangs pinned back::, 0.4::short hair::, 0.8::wolf cut::, 2::medium back nape::, 2::straight hair::, 1.8::voluminous crown::, 0.7::short-medium sidelocks::, -2::hime cut::,\n\n1.5::(medium cat-shaped hair clip, cute one cat face hair ornament, droopy pleading eyes, big glossy watery eyes, sad puppy eyes, kawaii expression, no nose cat)::, -2::side hairclip, multiple hair clips, multiple hair accessories, duplicate accessories, extra hair ornaments::,",
+   "negative": "",
+   "id": "my7xw4ii",
+   "title": "먕함",
+   "cat": "OWNER",
+   "outfit": "",
+   "intro": "접니다",
+   "gallery": []
+  }
+ ],
  "prompts": [],
  "logs": [],
  "lines": "……왔구나.\n나 보러 온 거야?\n오늘은 뭐 하러 왔어?\n계속 여기 있어 줄 거지?\n오늘도 재밌게 놀자♡",
