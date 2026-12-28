@@ -7,8 +7,8 @@
  "sns": "X | https://x.com",
  "accent": "#ff1f39",
  "tmpl": {
-  "prompt": "1girl, [캐릭터 특징], [머리], [눈], [의상]",
-  "negative": "lowres, bad anatomy"
+  "prompt": "",
+  "negative": ""
  },
  "chars": [
   {
