@@ -17,8 +17,10 @@
    "id": "my7vyrcl",
    "title": "먕함",
    "cat": "OWNER",
-   "intro": "",
-   "gallery": [],
+   "intro": "소개합니다\n접니다",
+   "gallery": [
+    "images/1798502113715-kz9et.jpg"
+   ],
    "img": "images/1798501863671-fw2it.jpg"
   }
  ],
