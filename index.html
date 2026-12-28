@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAT ARCHIVE</title>
+<link href="https://cdn.jsdelivr.net/npm/galmuri@2.40.0/dist/galmuri.css" rel="stylesheet">
+<style>
+:root{--a:#e0243a;--k:#000;--w:#fff;--g:#e6e6e6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--w);color:var(--k);font:15px/1.6 system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+h1,h2,h3,.f{font-family:Montserrat,Jua,sans-serif;line-height:1.15;margin:0}
+button,input,textarea,select,.btn{font:inherit;color:inherit}
+button,.btn{background:var(--w);border:2px solid var(--k);border-radius:99px;padding:5px 16px;cursor:pointer;text-decoration:none;display:inline-block}
+button:hover,.btn:hover,.on{background:var(--k);color:var(--w)}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+input,textarea,select{width:100%;border:1px solid #888;border-radius:8px;padding:8px;background:var(--w)}
+header{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:14px 4vw}
+header .f{margin-right:auto;cursor:pointer;font-size:20px}
+header button{border-color:transparent}
+main{flex:1;width:100%;max-width:1100px;margin:auto;padding:16px 4vw 180px}
+footer{text-align:center;font-size:11px;padding:14px}
+#splash{position:fixed;inset:0;background:var(--k);color:var(--w);z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px}
+#splash[hidden]{display:none}
+#splash h1{font-size:clamp(34px,9vw,84px)}
+#splash button{background:var(--a);border-color:var(--a);color:var(--w)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:18px}
+.card{cursor:pointer;border:0;border-radius:0;padding:0;text-align:left;background:none}
+.card:hover{background:none;color:var(--a)}
+.card img,.ph{width:100%;aspect-ratio:3/4;object-fit:cover;background:var(--g);display:grid;place-items:center;font-size:40px}
+.home{text-align:center}
+.home h1{font-size:clamp(30px,6vw,60px)}
+.avatar{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--k)}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:30px 0}
+.menu button{border-radius:16px;padding:28px;font-size:18px}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:start}
+.hero>img,.hero>.ph{width:100%;max-height:85vh;object-fit:contain;aspect-ratio:auto;min-height:320px}
+.hero h2{font-size:clamp(28px,4.5vw,48px);text-transform:uppercase;overflow-wrap:anywhere}
+.num{font-size:24px;border-top:2px solid var(--k);display:inline-block}
+.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.thumbs img{width:100%;aspect-ratio:16/9;object-fit:cover;filter:grayscale(1);cursor:pointer}
+.thumbs img:hover{filter:none}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;border:2px solid var(--k);border-radius:12px;padding:12px;margin:4px 0 10px;font:13px/1.6 ui-monospace,monospace;max-height:260px;overflow:auto}
+.p{white-space:pre-wrap}
+dialog{width:min(620px,94vw);max-height:90vh;border:2px solid var(--k);border-radius:18px;padding:22px}
+dialog::backdrop{background:#0009}
+dialog img{max-width:100%;max-height:50vh;display:block;margin:auto}
+label{display:block;margin:10px 0}
+#cat{position:fixed;left:12px;bottom:8px;width:120px;border:0;padding:0;background:none}
+#cat .lid,#cat.pet .eye{display:none}
+#cat.pet .lid{display:block}
+.ear{transition:transform .2s;transform-box:fill-box;transform-origin:50% 100%}
+#cat.pet .l{transform:rotate(-55deg)}
+#cat.pet .r{transform:rotate(55deg)}
+#bubble{position:fixed;left:100px;bottom:150px;background:var(--w);border:2px solid var(--k);border-radius:18px 18px 18px 2px;padding:6px 14px}
+#cat[hidden],#bubble[hidden]{display:none}
+@media(max-width:700px){.hero{grid-template-columns:1fr}#cat{width:84px}#bubble{bottom:108px;left:70px}}
+/* 도트 공포게임 테마 */
+:root{--k:#eeeaf2;--w:#1d1a23;--g:#35303f}
+body,h1,h2,h3,.f,pre,button,input,textarea,.btn{font-family:Galmuri11,monospace}
+body{background:repeating-linear-gradient(0deg,#0000 0 3px,#0004 3px 4px),radial-gradient(#3b3447,#0d0b11) fixed}
+button,.btn,input,textarea,select,pre,dialog,.avatar{border-radius:0}
+button,.btn,dialog{box-shadow:inset 0 0 0 2px var(--w),4px 4px 0 #000}
+dialog{background:var(--w);color:var(--k)}
+.card{box-shadow:none}
+#splash{background:#07060a;color:#eeeaf2}
+#cat{box-shadow:none;filter:drop-shadow(0 0 2px #fff)}
+#cat:hover{background:none}
+.game{display:grid;grid-template-columns:200px 1fr;gap:16px;align-items:start}
+.win{border:3px double var(--k);background:var(--w);padding:10px;margin-bottom:14px;text-align:center}
+.menu{display:block;margin:0}
+.menu button{display:block;width:100%;border:0;box-shadow:none;border-radius:0;padding:6px;font-size:14px;text-align:left}
+.menu button:hover::before{content:"▶ "}
+.gauge{height:18px;border:2px solid var(--k);background:#000;margin:6px 0}
+.gauge i{display:block;height:100%;background:repeating-linear-gradient(90deg,var(--a) 0 8px,#000 8px 10px)}
+.stage{border:6px double var(--k);background:var(--g);padding:0;box-shadow:0 0 30px #000;width:100%;border-radius:0}
+.stage:hover{background:var(--g)}
+.stage img,.stage .ph{display:grid;place-items:center;width:100%;height:56vh;min-height:300px;object-fit:contain}
+.talk{position:relative;border:3px double var(--k);background:var(--w);padding:20px 16px 12px;margin-top:22px;min-height:100px}
+.talk b{position:absolute;top:-16px;left:14px;background:var(--k);color:var(--w);padding:2px 14px}
+@media(max-width:800px){.game{grid-template-columns:1fr}.game>:nth-child(2){order:-1}}
+.card{border:3px double var(--k);background:var(--w);padding:6px;text-align:center}
+.card:hover{background:var(--w);border-color:var(--a)}
+.card b{display:block;padding:6px}
+.grid.logs{grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
+.log{position:relative;border:3px double var(--k);background:#000}
+.log>button{display:block;width:100%;border:0;padding:0;box-shadow:none}
+.log>button img,.log>button .ph{width:100%;aspect-ratio:3/4;object-fit:cover}
+.log.open>button{opacity:.25}
+.over{position:absolute;inset:0;overflow:auto;padding:16px;white-space:pre-wrap;color:#fff;background:#0006;cursor:pointer}
+.over img{max-width:100%}
+.over[hidden]{display:none}
+textarea[readonly]{margin:4px 0 10px;resize:vertical}
+</style>
+</head>
+<body>
+<div id="splash">
+ <svg width="90" viewBox="0 0 100 80" fill="#fff" aria-hidden="true"><path d="M12 5l24 18h28L88 5l4 40c0 45-84 45-84 0z"/><g fill="#000"><circle cx="34" cy="45" r="5"/><circle cx="66" cy="45" r="5"/></g></svg>
+ <h1>CAT ARCHIVE</h1>
+ <button id="enter">들어가기</button>
+ <small>dear my lovely cat♡</small>
+</div>
+<header></header>
+<main></main>
+<button id="cat" aria-label="고양이 쓰다듬기" hidden>
+<svg viewBox="0 0 120 130">
+ <path d="M88 118q30 0 22-34" fill="none" stroke="#000" stroke-width="10" stroke-linecap="round"/>
+ <path d="M35 65Q15 125 40 124h40q25 1 5-59z"/>
+ <path class="ear l" d="M27 35L28 3l25 20z"/><path class="ear r" d="M93 35L92 3 67 23z"/>
+ <ellipse cx="60" cy="45" rx="35" ry="29"/>
+ <g class="eye" fill="#fff"><circle cx="47" cy="43" r="6"/><circle cx="73" cy="43" r="6"/></g>
+ <g class="lid" fill="none" stroke="#fff" stroke-width="2.5"><path d="M41 43q6 6 12 0M67 43q6 6 12 0"/></g>
+ <path d="M56 54h8l-4 4z" fill="#fff"/>
+ <path d="M38 70q22 12 44 0" fill="none" stroke="var(--a)" stroke-width="6"/>
+ <path d="M52 100v23M68 100v23" stroke="#fff" stroke-width="2"/>
+</svg></button>
+<div id="bubble" role="status" hidden></div>
+<footer>dear my lovely cat♡</footer>
+<dialog></dialog>
+<script>
+const $=s=>document.querySelector(s);
+const main=$('main'),dlg=$('dialog');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const TYPES={chars:'CHARACTER',prompts:'PROMPT',logs:'LOGS'};
+const MEOWS=['야옹♡','오늘도 왔어?','조금만 더 쓰다듬어 줘','골골골…','좋은 프롬프트 찾았어?','츄르는 없어?','냥, 기분 좋아'];
+let D={about:{name:'집사',text:'자기소개를 적어 주세요.',img:''},sns:'X | https://x.com',accent:'#e0243a',tmpl:{prompt:'1girl, [캐릭터 특징], [머리], [눈], [의상]',negative:'lowres, bad anatomy'},chars:[],prompts:[],logs:[]};
+const LINES='……왔구나.\n뒤는 돌아보지 마.\n오늘은 어떤 프롬프트를 찾아?\n계속 여기 있어 줄 거지?';
+let points=0;try{points=+localStorage.getItem('love')||0}catch{}
+function love(n){
+ points=Math.min(100,points+n);try{localStorage.setItem('love',points)}catch{}
+ if(!$('#gauge'))return;
+ $('#gauge i').style.width=points+'%';$('#pt').textContent=points+'/100';$('#gauge').setAttribute('aria-valuenow',points);
+ $('#lv').textContent=points<30?'낯선 사람':points<70?'아는 사이':points<100?'소중한 사람':'영원히 함께';
+}
+let gh=null,sha=null,cat='전체',query='';
+const local={};
+const src=p=>esc(local[p]||p);
+const pic=(p,a='')=>p?`<img src="${src(p)}" alt="${esc(a)}" loading="lazy">`:'<div class="ph">🐾</div>';
+
+async function api(path,opt={}){
+ const r=await fetch(`https://api.github.com/repos/${gh.repo}${path}`,{cache:'no-store',...opt,headers:{Authorization:'Bearer '+gh.token,Accept:'application/vnd.github+json'}});
+ if(!r.ok){const e=Error('GitHub 오류 '+r.status);e.status=r.status;throw e}
+ return r.json();
+}
+const b64=bytes=>{let s='';for(const b of bytes)s+=String.fromCharCode(b);return btoa(s)};
+async function pull(){
+ try{const f=await api('/contents/data.json');sha=f.sha;
+  D=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(f.content.replace(/\n/g,'')),c=>c.charCodeAt(0))));
+ }catch(e){if(e.status!==404)throw e;sha=null}
+}
+async function commit(next){
+ const r=await api('/contents/data.json',{method:'PUT',body:JSON.stringify({message:'update data',content:b64(new TextEncoder().encode(JSON.stringify(next,null,1))),...(sha&&{sha})})});
+ sha=r.content.sha;D=next;render();
+}
+async function upload(file){
+ const path=`images/${Date.now()}-${Math.random().toString(36).slice(2,7)}.${file.name.split('.').pop().toLowerCase()}`;
+ await api('/contents/'+path,{method:'PUT',body:JSON.stringify({message:'add image',content:b64(new Uint8Array(await file.arrayBuffer()))})});
+ local[path]=URL.createObjectURL(file);return path;
+}
+
+function form(title,fields,save){
+ dlg.innerHTML=`<form><h3>${title}</h3>${fields.map(([k,l,t,v])=>`<label>${l}${t==='area'?`<textarea name="${k}" rows="4">${esc(v)}</textarea>`:`<input name="${k}" type="${t||'text'}" ${t==='file'?'accept="image/*"':t==='files'?'':`value="${esc(v)}"`}>`}</label>`.replace('type="files"','type="file" multiple accept="image/*"')).join('')}<div class="row"><button>저장</button><button type="button" data-do="close">취소</button></div><p role="alert"></p></form>`;
+ const f=dlg.firstChild;
+ f.onsubmit=async e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;f.querySelector('[role=alert]').textContent='저장 중…';
+  try{await save(f.elements);dlg.close()}catch(x){f.querySelector('[role=alert]').textContent=x.message+' · 토큰 권한을 확인하거나 새로고침 후 다시 시도해 주세요.';b.disabled=false}};
+ dlg.showModal();
+}
+function edit(type,id){
+ const old=D[type].find(x=>x.id===id)||(type==='chars'?{...D.tmpl}:{});
+ const fields=[['title',type==='chars'?'캐릭터 이름':'제목','',old.title],['cat','카테고리','',old.cat],['img','대표 이미지','file']];
+ if(type==='logs')fields.push(['text','채팅 로그','area',old.text]);
+ else fields.push(['prompt','프롬프트','area',old.prompt],['negative','네거티브 프롬프트','area',old.negative]);
+ if(type==='chars')fields.push(['intro','캐릭터 소개','area',old.intro]);
+ if(type!=='prompts')fields.push(['more','추가 이미지 (여러 장 가능)','files']);
+ form(id?'수정':'새로 추가',fields,async el=>{
+  const item={...old,id:old.id||Date.now().toString(36)};
+  for(const [k,,t] of fields)if(t!=='file'&&t!=='files')item[k]=el[k].value.trim();
+  if(!item.title)throw Error('이름이나 제목을 입력해 주세요');
+  if(el.img.files[0])item.img=await upload(el.img.files[0]);
+  if(el.more){item.gallery=[...(item.gallery||[])];for(const f of el.more.files)item.gallery.push(await upload(f))}
+  await commit({...D,[type]:id?D[type].map(x=>x.id===id?item:x):[...D[type],item]});
+ });
+}
+function settings(){
+ form('사이트 설정',[['name','내 이름','',D.about.name],['text','내 소개','area',D.about.text],['img','프로필 이미지','file'],['hero','메인 화면 캐릭터 사진','file'],['lines','캐릭터 대사 (한 줄에 하나)','area',D.lines||LINES],['sns','SNS 링크 (한 줄에 하나: 이름 | 주소)','area',D.sns],['accent','포인트 색 (빨강 #e0243a / 파랑 #1f5eff)','color',D.accent],['p','캐릭터 기본 프롬프트 양식','area',D.tmpl.prompt],['n','캐릭터 기본 네거티브 양식','area',D.tmpl.negative]],async el=>{
+  const img=el.img.files[0]?await upload(el.img.files[0]):D.about.img;
+  const hero=el.hero.files[0]?await upload(el.hero.files[0]):D.hero;
+  await commit({...D,hero,lines:el.lines.value,about:{name:el.name.value,text:el.text.value,img},sns:el.sns.value,accent:el.accent.value,tmpl:{prompt:el.p.value,negative:el.n.value}});
+ });
+}
+const boxes=x=>[['prompt','프롬프트'],['negative','네거티브']].filter(([k])=>x[k]).map(([k,l])=>`<div class="row"><b>${l}</b><button data-do="copy" data-k="${k}" data-id="${x.id}">복사</button></div><textarea readonly rows="6" aria-label="${l}">${esc(x[k])}</textarea>`).join('');
+const tools=(t,id)=>gh?`<div class="row"><button data-do="edit" data-t="${t}" data-id="${id}">수정</button><button data-do="del" data-t="${t}" data-id="${id}">삭제</button></div>`:'';
+
+function cards(type){
+ const list=D[type].filter(x=>(cat==='전체'||(x.cat||'기타')===cat)&&x.title.toLowerCase().includes(query.toLowerCase()));
+ $('#list').innerHTML=list.map(x=>type==='logs'
+  ?`<div><div class="log"><button data-do="log" aria-label="${esc(x.title)} 로그 보기">${pic(x.img,x.title)}</button><div class="over" data-do="log" tabindex="0" hidden>${esc(x.text)}${(x.gallery||[]).map(g=>pic(g)).join('')}</div></div><h3>${esc(x.title)}</h3>${tools(type,x.id)}</div>`
+  :`<button class="card" data-do="open" data-t="${type}" data-id="${x.id}">${pic(x.img,x.title)}<b>${esc(x.title)}</b></button>`).join('')||`<p>보여 줄 항목이 없어요.${gh?' "새로 추가"를 눌러 주세요.':''}</p>`;
+}
+function render(){
+ document.documentElement.style.setProperty('--a',D.accent);
+ const [page,id]=location.hash.slice(1).split('/');
+ const nav=(h,l)=>`<button data-go="${h}" class="${page===h?'on':''}">${l}</button>`;
+ $('header').innerHTML=`<span class="f" data-go="main">CAT ARCHIVE</span>${Object.entries(TYPES).map(([k,v])=>nav(k,v)).join('')}${gh?'<button data-do="settings">설정</button><button data-do="logout">로그아웃</button>':'<button data-do="login">관리자</button>'}`;
+ const home=!TYPES[page]&&page!=='char'&&page!=='prompt';
+ $('#cat').hidden=!home;$('#bubble').hidden=true;
+ if(home){
+  const links=String(D.sns).split('\n').map(l=>l.split('|').map(s=>s.trim())).filter(([,u])=>/^https?:\/\//.test(u));
+  const now=new Date(),h=now.getHours();
+  const slots=links.map(([n,u])=>`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`);
+  main.innerHTML=`<div class="game"><div><div class="win">${now.getMonth()+1}월 ${now.getDate()}일<h2>${h>=6&&h<18?'낮':'밤'}</h2></div><div class="win menu">${Object.entries(TYPES).map(([k,v])=>`<button data-go="${k}">${v}</button>`).join('')}</div><div class="win">♥ 호감도 <span id="pt"></span><div class="gauge" id="gauge" role="meter" aria-label="호감도"><i></i></div><small id="lv"></small></div></div>
+  <div><button class="stage" id="girl" aria-label="캐릭터에게 말 걸기">${pic(D.hero,D.about.name)}</button><div class="talk"><b>${esc(D.about.name)}</b><span class="p" id="say">${esc(D.about.text)}</span></div><div class="row" style="justify-content:center">${slots.join('')}</div></div></div>`;
+  love(0);
+  $('#girl').onclick=()=>{const l=String(D.lines||LINES).split('\n').filter(x=>x.trim());$('#say').textContent=l[Math.random()*l.length|0]||'……';love(1)};
+ }else if(page==='char'){
+  const i=D.chars.findIndex(x=>x.id===id),c=D.chars[i];
+  if(!c){main.innerHTML='<p>캐릭터를 찾을 수 없어요.</p>';return}
+  const two=n=>String(n).padStart(2,'0');
+  main.innerHTML=`<button data-go="chars">목록으로</button><br><br><div class="hero">${c.img?`<img id="big" src="${src(c.img)}" alt="${esc(c.title)}">`:'<div class="ph">🐾</div>'}<div><span class="num f">${two(i+1)}/<small>${two(D.chars.length)}</small></span><p>${esc(c.cat)}</p><h2>${esc(c.title)}</h2>${tools('chars',c.id)}<p class="p">${esc(c.intro)}</p>${boxes(c)}<div class="thumbs">${[c.img,...(c.gallery||[])].filter(Boolean).map(p=>`<img src="${src(p)}" alt="" data-do="swap">`).join('')}</div></div></div>`;
+ }else if(page==='prompt'){
+  const x=D.prompts.find(v=>v.id===id);
+  if(!x){main.innerHTML='<p>프롬프트를 찾을 수 없어요.</p>';return}
+  main.innerHTML=`<button data-go="prompts">목록으로</button><br><br><div class="hero">${pic(x.img,x.title)}<div><p>${esc(x.cat)}</p><h2>${esc(x.title)}</h2>${tools('prompts',x.id)}${boxes(x)}</div></div>`;
+ }else{
+  const cats=['전체',...new Set(D[page].map(x=>x.cat||'기타'))];
+  if(!cats.includes(cat))cat='전체';
+  main.innerHTML=`<h2>${TYPES[page]}</h2><div class="row">${cats.map(c=>`<button data-do="cat" data-id="${esc(c)}" class="${c===cat?'on':''}">${esc(c)}</button>`).join('')}</div><input id="q" type="search" placeholder="${page==='chars'?'캐릭터 이름':'제목'} 검색" value="${esc(query)}">${gh?`<div class="row"><button data-do="edit" data-t="${page}">새로 추가</button></div>`:'<br><br>'}<div class="grid ${page}" id="list"></div>`;
+  $('#q').oninput=e=>{query=e.target.value;cards(page)};cards(page);
+ }
+}
+function login(){
+ const own=location.hostname.split('.')[0],seg=location.pathname.split('/')[1];
+ const guess=location.hostname.endsWith('github.io')?`${own}/${seg&&!seg.includes('.')?seg:location.hostname}`:'';
+ form('관리자 로그인',[['repo','저장소 (아이디/저장소이름)','',guess],['token','GitHub 토큰','password','']],async el=>{
+  gh={repo:el.repo.value.trim(),token:el.token.value.trim()};
+  try{const r=await api('');if(!r.permissions?.push)throw Error('쓰기 권한이 없어요');await pull()}catch(e){gh=null;throw e}
+  sessionStorage.setItem('gh',JSON.stringify(gh));render();
+ });
+}
+document.onclick=async e=>{
+ const t=e.target.closest('[data-do],[data-go]');if(!t)return;
+ const {go,do:act,id,t:type,k}=t.dataset;
+ if(go){cat='전체';query='';location.hash=go;return}
+ const find=()=>[...D.chars,...D.prompts].find(x=>x.id===id);
+ if(act==='close')dlg.close();
+ if(act==='login')login();
+ if(act==='logout'){gh=null;sessionStorage.removeItem('gh');render()}
+ if(act==='settings')settings();
+ if(act==='cat'){cat=id;render()}
+ if(act==='swap')$('#big')&&($('#big').src=t.src);
+ if(act==='copy'){try{await navigator.clipboard.writeText(find()[k]);t.textContent='복사됨'}catch{t.textContent='직접 선택해 복사해 주세요'}}
+ if(act==='edit'){dlg.close();edit(type,id)}
+ if(act==='del'&&confirm('정말 삭제할까요?')){
+  try{await commit({...D,[type]:D[type].filter(x=>x.id!==id)});dlg.close();if(type!=='logs')location.hash=type}catch(x){alert(x.message)}
+ }
+ if(act==='open')location.hash=(type==='chars'?'char/':'prompt/')+id;
+ if(act==='log'){const box=t.closest('.log'),o=box.querySelector('.over');o.hidden=!o.hidden;box.classList.toggle('open',!o.hidden)}
+};
+let timer;
+$('#cat').onclick=()=>{
+ love(2);$('#cat').classList.add('pet');const b=$('#bubble');b.textContent=MEOWS[Math.random()*MEOWS.length|0];b.hidden=false;
+ clearTimeout(timer);timer=setTimeout(()=>{$('#cat').classList.remove('pet');b.hidden=true},2500);
+};
+$('#enter').onclick=()=>{$('#splash').hidden=true;if(!location.hash)location.hash='main'};
+addEventListener('hashchange',()=>{dlg.close();render();scrollTo(0,0)});
+(async()=>{
+ try{const r=await fetch('data.json?t='+Date.now());if(r.ok)D=await r.json()}catch{}
+ try{gh=JSON.parse(sessionStorage.getItem('gh'));if(gh)await pull()}catch{gh=null}
+ render();
+})();
+</script>
+</body>
+</html>
