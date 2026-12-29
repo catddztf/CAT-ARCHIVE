@@ -85,17 +85,6 @@
    "img": "images/1798505348539-gcool.png"
   },
   {
-   "prompt": "boy, bishounen, exceptionally handsome man, androgynous beauty, slim build, pale skin, seductive appearance, androgynous beauty, \n\ndelicate facial features, refined face,\n\n2::pale purple eyes::, narrow eyes, half-lidded eyes, languid gaze, 1.5::extremely long blush pink eyelashes::, slightly droopy eyes, naturally alluring eyes, faintly flushed eyelids, sensual expression, effortlessly seductive, languid and mysterious aura, \n\npale blush pink hair, soft dusty pink hair, medium hair, silky hair, 1.5::fluffy layered hair::, voluminous hair, slightly messy hair, soft hair strands framing face, elegant hairstyle, -2::forehead::\n\nslender neck, visible collarbones, slender elegant physique, samll dark crimson kanji tattoo reading \"愛\" on the back of the neck, small dark crimson kanji tattoo reading \"愛\" on one side of the waist,",
-   "negative": "",
-   "id": "my7zqets",
-   "title": "채미서",
-   "cat": "MALE",
-   "outfit": "",
-   "intro": "채미서 | 남성 | 176cm\n\n#나른 #몽롱 #플로럴향",
-   "img": "images/1798505491600-8suvu.png",
-   "gallery": []
-  },
-  {
    "prompt": "boy, solo, -2::aged up::, bishounen, exceptionally handsome man, 2::slim build, slender::, 1.3::pale white skin::, 1.2::cool toned skin::, 2.5::androgynous beauty::, sharp delicate facial features, refined face, sharp jawline, 0.6::big eyes::, closed mouth, lovely, languid expression, bright smile, \n\n1.5::crimson red eyes::, -2::sanpaku::, 0.4::tsurime::, sharp eyes, half-closed eyes, long eyeline, 2::long pale sky blue eyelashes::, 0.9::aegyo sal::, 1.2::faintly flushed eyelids::, soft pink lip, \n\n1.5::pale sky blue hair::, 2::very long hair::, 3::straight hair::, 2::blunt bangs::, hair intake, 1.8::long sidelocks::, 2.5::blush pink colored inner hair::, -2::hime cut, forehead, short sidelocks::,",
    "negative": "",
    "id": "my82p6hv",
@@ -104,6 +93,17 @@
    "outfit": "",
    "intro": "나 리 | 남성 | 173cm\n\n#순수 #아방 #솜사탕향",
    "img": "images/1798510472995-iinup.png",
+   "gallery": []
+  },
+  {
+   "prompt": "boy, bishounen, exceptionally handsome man, androgynous beauty, slim build, pale skin, seductive appearance, androgynous beauty, \n\ndelicate facial features, refined face,\n\n2::pale purple eyes::, narrow eyes, half-lidded eyes, languid gaze, 1.5::extremely long blush pink eyelashes::, slightly droopy eyes, naturally alluring eyes, faintly flushed eyelids, sensual expression, effortlessly seductive, languid and mysterious aura, \n\npale blush pink hair, soft dusty pink hair, medium hair, silky hair, 1.5::fluffy layered hair::, voluminous hair, slightly messy hair, soft hair strands framing face, elegant hairstyle, -2::forehead::\n\nslender neck, visible collarbones, slender elegant physique, samll dark crimson kanji tattoo reading \"愛\" on the back of the neck, small dark crimson kanji tattoo reading \"愛\" on one side of the waist,",
+   "negative": "",
+   "id": "my7zqets",
+   "title": "채미서",
+   "cat": "MALE",
+   "outfit": "",
+   "intro": "채미서 | 남성 | 176cm\n\n#나른 #몽롱 #플로럴향",
+   "img": "images/1798505491600-8suvu.png",
    "gallery": []
   },
   {
