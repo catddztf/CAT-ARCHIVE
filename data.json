@@ -91,17 +91,6 @@
    "img": "images/1798506899882-k7gw7.png"
   },
   {
-   "prompt": "girl, solo, 2::aged up::, exceptionally beautiful woman, slender elegant figure, 0.9::mature female::, 1.3::pale skin::, sharp delicate facial features, 1.2::refined face, slightly narrow face::, one scar across left eye, \n\n2::whtie eyes, vivid red pupils::, -2::sanpaku::, 1.3::sharp eyes::, 1.2::narrow eyes::, 0.5::tsurime::, long eyeline, 2::long eyelashes::, 0.9::aegyo sal::, \n\nlong pale ash blonde hair, 2::shaggy layered cut hair::, 1.2::cascading layers::, 0.9::smooth straight hair::, 1::voluminous hair::, 0.7::long curtain bangs::, 1.3::side swept bangs:: 1.3::long face-framing layers::, 1.1::medium-length side bangs::, feathered front layers, 1.3::wispy tapered ends::, 1.3::outward flipped ends::, flowing hair,",
-   "negative": "",
-   "id": "my7yg1ms",
-   "title": "도살연",
-   "cat": "FEMALE",
-   "outfit": "",
-   "intro": "도살연 | 여성 | 179cm\n\n#사이코패스 #광기 #보드카향",
-   "gallery": [],
-   "img": "images/1798507305513-s0glz.png"
-  },
-  {
    "prompt": "boy, bishounen, exceptionally handsome man, androgynous beauty, youthful appearance, delicate facial features, pale skin, nose blush, \n\nblack hair, short fluffy hair, voluminous hair, 1.5::rounded hairstyle::, heavily layered hair, 2::thick wavy bangs, voluminous swept bangs, overlapping curved bangs, side-swept fringe::, 1.4::curled hair ends, outward flipped hair tips, feathered layers, fluffy side locks::, curled sideburns, tousled hair, wispy hair strands, \n\npale pink irises, glossy eyes, sleepy gaze, slightly droopy eyes, 1.7::extremely long black eyelashes, faintly flushed eyelids::, 1.5::aegyo sal::, \n\nbig black rabbit ears, soft fluffy long upright rabbit ears, soft pink inner ears, small fluffy black rabbit tail,",
    "negative": "",
    "id": "my80vova",
@@ -111,6 +100,17 @@
    "intro": "도 연 | 남성 | 167cm\n\n#새침 #도도 #튤립향",
    "img": "images/1798507417510-kx23j.png",
    "gallery": []
+  },
+  {
+   "prompt": "girl, solo, 2::aged up::, exceptionally beautiful woman, slender elegant figure, 0.9::mature female::, 1.3::pale skin::, sharp delicate facial features, 1.2::refined face, slightly narrow face::, one scar across left eye, \n\n2::whtie eyes, vivid red pupils::, -2::sanpaku::, 1.3::sharp eyes::, 1.2::narrow eyes::, 0.5::tsurime::, long eyeline, 2::long eyelashes::, 0.9::aegyo sal::, \n\nlong pale ash blonde hair, 2::shaggy layered cut hair::, 1.2::cascading layers::, 0.9::smooth straight hair::, 1::voluminous hair::, 0.7::long curtain bangs::, 1.3::side swept bangs:: 1.3::long face-framing layers::, 1.1::medium-length side bangs::, feathered front layers, 1.3::wispy tapered ends::, 1.3::outward flipped ends::, flowing hair,",
+   "negative": "",
+   "id": "my7yg1ms",
+   "title": "도살연",
+   "cat": "FEMALE",
+   "outfit": "",
+   "intro": "도살연 | 여성 | 179cm\n\n#사이코패스 #광기 #보드카향",
+   "gallery": [],
+   "img": "images/1798507305513-s0glz.png"
   },
   {
    "prompt": "boy, bishounen, exceptionally handsome man, 1.7::androgynous beauty::, slim build, 1.3::pale skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, \n\ncrimson-pink hair, 0.3::wolf cut::, 1.1::short back nape::, {hair slicked back, forehead}, \n\nslightly upturned eyes, crimson-pink eyelashes, (right eye: pale pink iris, pale red gradient iris, {black slit pupil}), (left eye:solid black iris, {glowing crimson heart-shaped pupil}, 1.8::black sclera::),",
