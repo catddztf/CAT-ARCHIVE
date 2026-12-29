@@ -85,17 +85,6 @@
    "img": "images/1798504932640-pe8qy.png"
   },
   {
-   "prompt": "boy, solo, -2::aged up::, bishounen, exceptionally handsome man, 2::slim build, slender::, 1.3::pale white skin::, 1.2::cool toned skin::, 2.5::androgynous beauty::, sharp delicate facial features, refined face, sharp jawline, 0.6::big eyes::, closed mouth, lovely, languid expression, bright smile, \n\n1.5::crimson red eyes::, -2::sanpaku::, 0.4::tsurime::, sharp eyes, half-closed eyes, long eyeline, 2::long pale sky blue eyelashes::, 0.9::aegyo sal::, 1.2::faintly flushed eyelids::, soft pink lip, \n\n1.5::pale sky blue hair::, 2::very long hair::, 3::straight hair::, 2::blunt bangs::, hair intake, 1.8::long sidelocks::, 2.5::blush pink colored inner hair::, -2::hime cut, forehead, short sidelocks::,",
-   "negative": "",
-   "id": "my82p6hv",
-   "title": "나 리",
-   "cat": "MALE",
-   "outfit": "",
-   "intro": "나 리 | 남성 | 173cm\n\n#순수 #아방 #솜사탕향",
-   "img": "images/1798510472995-iinup.png",
-   "gallery": []
-  },
-  {
    "prompt": "boy, solo, adult male, deep sea cosmic cat spirit, 2.7::ethereal androgynous beauty::, 2::slim build, slender::, slender graceful body, 1.2::cool pale skin::, 1.1::delicate sharp facial features::, refined face, sharp jawline, 1.3::short nose::, closed mouth, \n\n1.8::deep midnight blue hair with luminous icy cyan inner hair::, 0.5::short hair::, 0.5::jellyfish haircut::, 0.4::wolf cut::, 2::long back nape, waist-length back hair::, 1.4::silky curved bangs::, 1.3::big single hair intake, only one hair intake::, 1.8::short sidelocks::, 1.3::voluminous crown::, 0.4::messy hair::, -2::forehead, hime cut::, \n\n1.7::glowing magenta eyes with narrow feline pupils::, 0.7::tsurime::, 1.1::big eyes::, slightly upturned eyes, 0.5::narrow eyes::, 2::long pale blue eyelashes::, 1.3::aegyo sal::, subtle indifferent expression,\n\n1.8::translucent dark blue feline ears with bioluminescent edges::, long flowing transparent cat tail containing miniature galaxies and luminous particles, black choker, \n\ndelicate glowing small waterdrop markings beneath eyes,",
    "outfit": "",
    "negative": "",
@@ -104,6 +93,17 @@
    "cat": "OWNER",
    "intro": "미미",
    "img": "images/1798511648921-em3jy.png",
+   "gallery": []
+  },
+  {
+   "prompt": "boy, solo, -2::aged up::, bishounen, exceptionally handsome man, 2::slim build, slender::, 1.3::pale white skin::, 1.2::cool toned skin::, 2.5::androgynous beauty::, sharp delicate facial features, refined face, sharp jawline, 0.6::big eyes::, closed mouth, lovely, languid expression, bright smile, \n\n1.5::crimson red eyes::, -2::sanpaku::, 0.4::tsurime::, sharp eyes, half-closed eyes, long eyeline, 2::long pale sky blue eyelashes::, 0.9::aegyo sal::, 1.2::faintly flushed eyelids::, soft pink lip, \n\n1.5::pale sky blue hair::, 2::very long hair::, 3::straight hair::, 2::blunt bangs::, hair intake, 1.8::long sidelocks::, 2.5::blush pink colored inner hair::, -2::hime cut, forehead, short sidelocks::,",
+   "negative": "",
+   "id": "my82p6hv",
+   "title": "나 리",
+   "cat": "MALE",
+   "outfit": "",
+   "intro": "나 리 | 남성 | 173cm\n\n#순수 #아방 #솜사탕향",
+   "img": "images/1798510472995-iinup.png",
    "gallery": []
   },
   {
