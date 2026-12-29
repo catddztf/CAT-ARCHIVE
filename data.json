@@ -113,17 +113,6 @@
    "gallery": []
   },
   {
-   "prompt": "boy, bishounen, exceptionally handsome man, androgynous beauty,  \nslender, red skin, androgynous beauty, sharp delicate facial features, \nsharp eyes, long eyeline, white eyelashes, vivid yellow eyes, \n2::white fluffy messy bob cut, small cone hair bun. hair over one eye(left side)::,\nvery sharp teeth, 2::long sharp nails::, \nvivid blue Tassel Earrings,",
-   "negative": "",
-   "id": "my810cp9",
-   "title": "반류아",
-   "cat": "NON HUMAN",
-   "outfit": "white and blue traditional god robe,",
-   "intro": "반류아 | 남성 | 177cm\n\n#장난꾸러기 #군림자",
-   "img": "images/1798507635021-7rfx3.png",
-   "gallery": []
-  },
-  {
    "prompt": "boy, solo, -2::aged up::, bishounen, exceptionally handsome man, 2.7::androgynous beauty::, slim build, 1.4::pale skin::, 1.1::cool-toned skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, 1.4::small face, short nose::, 0.8::big eyes::, sharp teeth, \n\n1.5::pale purple sclera, yellow eyes::, 1.8::white pupils::, goat-like eyes, horizontal rectangular pupils, white eyelashes, 0.7::jitome::,\n\nwhite hair, 2.7::diagonal bangs::, 2::inverted bob::, 1.8::yellow colored tips::, blunt ends, \n\nlow goat ears, soft pink inner ears, small white goat horn on left head, short curved horn, thick horn, 1.5::only left goat horn, no visible right goat horn::,",
    "negative": "",
    "id": "my812um3",
@@ -132,6 +121,17 @@
    "outfit": "",
    "intro": "염 설 | 남성 | 178cm\n\n#차분 #냉정 #메이플향",
    "img": "images/1798507751547-96t4r.png",
+   "gallery": []
+  },
+  {
+   "prompt": "boy, bishounen, exceptionally handsome man, androgynous beauty,  \nslender, red skin, androgynous beauty, sharp delicate facial features, \nsharp eyes, long eyeline, white eyelashes, vivid yellow eyes, \n2::white fluffy messy bob cut, small cone hair bun. hair over one eye(left side)::,\nvery sharp teeth, 2::long sharp nails::, \nvivid blue Tassel Earrings,",
+   "negative": "",
+   "id": "my810cp9",
+   "title": "반류아",
+   "cat": "NON HUMAN",
+   "outfit": "white and blue traditional god robe,",
+   "intro": "반류아 | 남성 | 177cm\n\n#장난꾸러기 #군림자",
+   "img": "images/1798507635021-7rfx3.png",
    "gallery": []
   },
   {
