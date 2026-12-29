@@ -36,16 +36,6 @@
    "img": "images/1798504932640-pe8qy.png"
   },
   {
-   "prompt": "boy, bishounen, exceptionally beautiful man,\nslender elegant figure, pale skin,\n1.8::androgynous beauty::, sharp delicate facial features, elegant and delicate facial features, refined face, slightly narrow face, \nhalf-lidded eyes, sleepy eyes, long eyeline, 2::long eyelashes::, aegyo sal, 2::solid black irises, black pupils::, -1::sanpaku::,   \naloof expression, emotionless expression, subtle mysterious gaze, crimson hair, very long hair, long curtain bangs, parted bangs, long side-swept bangs, face-framing bangs, wispy bangs,",
-   "negative": "",
-   "id": "my7ydymj",
-   "title": "장 미",
-   "cat": "MALE",
-   "outfit": "white shirts, open collar, oversized black suit jacket, black baggy pants,",
-   "intro": "장 미 | 남성 | 189cm\n\n#무심 #무던\n\n장미향",
-   "gallery": []
-  },
-  {
    "prompt": "boy, solo, bishounen, exceptionally handsome man, 0.7::decadent handsome appearance::, 1.3::pale skin::, 0.9::sharp facial features::, defined sharp jawline, slightly narrow face, broad shoulders, \n\nlight-blonde hair, pale golden blonde hair, 1.7::short  hair::, 1.1::straight hair::, 1.8::asymmetrical bangs::, 1.3::voluminous hair::, -2::wolf cut::, \n\n0.2::jitome::, sharp eyes, 1.1::narrow eyes::, 0.7::half-closed eyes::, 2::solid black irises, black pupils::, -2::sanpaku::, \n\n1.8::one small hoop ear piercing::,",
    "negative": "",
    "id": "my7yjkhy",
@@ -53,6 +43,16 @@
    "cat": "I & A",
    "outfit": "",
    "intro": "이안 킹슬리 | 남성 | 196cm\n\n#아기 고양이 #울보\n\nzeta 수월 님 아스란 中",
+   "gallery": []
+  },
+  {
+   "prompt": "boy, bishounen, exceptionally beautiful man,\nslender elegant figure, pale skin,\n1.8::androgynous beauty::, sharp delicate facial features, elegant and delicate facial features, refined face, slightly narrow face, \nhalf-lidded eyes, sleepy eyes, long eyeline, 2::long eyelashes::, aegyo sal, 2::solid black irises, black pupils::, -1::sanpaku::,   \naloof expression, emotionless expression, subtle mysterious gaze, crimson hair, very long hair, long curtain bangs, parted bangs, long side-swept bangs, face-framing bangs, wispy bangs,",
+   "negative": "",
+   "id": "my7ydymj",
+   "title": "장 미",
+   "cat": "MALE",
+   "outfit": "white shirts, open collar, oversized black suit jacket, black baggy pants,",
+   "intro": "장 미 | 남성 | 189cm\n\n#무심 #무던\n\n장미향",
    "gallery": []
   },
   {
