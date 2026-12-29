@@ -206,17 +206,6 @@
    "gallery": []
   },
   {
-   "prompt": "boy, bishounen, exceptionally handsome man, androgynous beauty,  \nslender, red skin, androgynous beauty, sharp delicate facial features, \nsharp eyes, long eyeline, white eyelashes, vivid yellow eyes, \n2::white fluffy messy bob cut, small cone hair bun. hair over one eye(left side)::,\nvery sharp teeth, 2::long sharp nails::, \nvivid blue Tassel Earrings,",
-   "negative": "",
-   "id": "my810cp9",
-   "title": "반류아",
-   "cat": "NON HUMAN",
-   "outfit": "white and blue traditional god robe,",
-   "intro": "반류아 | 남성 | 177cm\n\n#장난꾸러기 #군림자",
-   "img": "images/1798507635021-7rfx3.png",
-   "gallery": []
-  },
-  {
    "prompt": "boy, solo, -2::aged up::, bishounen, exceptionally handsome man, 2::slim build, slender::, 1.3::pale white skin::, 1.2::cool toned skin::, 2.5::androgynous beauty::, sharp delicate facial features, refined face, sharp jawline, 0.6::big eyes::, closed mouth, lovely, languid expression, bright smile, \n\n1.5::crimson red eyes::, -2::sanpaku::, 0.4::tsurime::, sharp eyes, half-closed eyes, long eyeline, 2::long pale sky blue eyelashes::, 0.9::aegyo sal::, 1.2::faintly flushed eyelids::, soft pink lip, \n\n1.5::pale sky blue hair::, 2::very long hair::, 3::straight hair::, 2::blunt bangs::, hair intake, 1.8::long sidelocks::, 2.5::blush pink colored inner hair::, -2::hime cut, forehead, short sidelocks::,",
    "negative": "",
    "id": "my82p6hv",
@@ -225,6 +214,17 @@
    "outfit": "",
    "intro": "나 리 | 남성 | 173cm\n\n#순수 #아방 #솜사탕향",
    "img": "images/1798510472995-iinup.png",
+   "gallery": []
+  },
+  {
+   "prompt": "boy, bishounen, exceptionally handsome man, androgynous beauty,  \nslender, red skin, androgynous beauty, sharp delicate facial features, \nsharp eyes, long eyeline, white eyelashes, vivid yellow eyes, \n2::white fluffy messy bob cut, small cone hair bun. hair over one eye(left side)::,\nvery sharp teeth, 2::long sharp nails::, \nvivid blue Tassel Earrings,",
+   "negative": "",
+   "id": "my810cp9",
+   "title": "반류아",
+   "cat": "NON HUMAN",
+   "outfit": "white and blue traditional god robe,",
+   "intro": "반류아 | 남성 | 177cm\n\n#장난꾸러기 #군림자",
+   "img": "images/1798507635021-7rfx3.png",
    "gallery": []
   },
   {
