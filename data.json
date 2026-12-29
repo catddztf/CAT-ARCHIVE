@@ -124,17 +124,6 @@
    "gallery": []
   },
   {
-   "prompt": "boy, solo, -2::aged up::, bishounen, exceptionally handsome man, 2.7::androgynous beauty::, slim build, 1.4::pale skin::, 1.1::cool-toned skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, 1.4::small face, short nose::, 0.8::big eyes::, sharp teeth, \n\n1.5::pale purple sclera, yellow eyes::, 1.8::white pupils::, goat-like eyes, horizontal rectangular pupils, white eyelashes, 0.7::jitome::,\n\nwhite hair, 2.7::diagonal bangs::, 2::inverted bob::, 1.8::yellow colored tips::, blunt ends, \n\nlow goat ears, soft pink inner ears, small white goat horn on left head, short curved horn, thick horn, 1.5::only left goat horn, no visible right goat horn::,",
-   "negative": "",
-   "id": "my812um3",
-   "title": "염 설",
-   "cat": "NON HUMAN",
-   "outfit": "",
-   "intro": "염 설 | 남성 | 178cm\n\n#차분 #냉정 #메이플향",
-   "img": "images/1798507751547-96t4r.png",
-   "gallery": []
-  },
-  {
    "prompt": "boy, solo, -3::aged up::, bishounen, exceptionally handsome man, 2::slim build, slender::, 1.5::narrow waist::, 1.3::pale white skin::, 1.1::cool toned skin::, 2.5::androgynous beauty::, sharp delicate facial features, refined face, sharp jawline, 0.9::small face::, 0.4::big eyes::, closed mouth, expressionless, \n\n2::vivid teal eyes::, -2::sanpaku::, 0.6::tsurime::,  1.5::sharp eyes::, 2::narrow eyes::, 1.6::half-closed eyes::, sleepy eyes, long eyeline, 2::long yellow eyelashes::, 1.1::aegyo sal::, 1.5::faintly flushed eyelids::, \n\n1.5::vivid yellow hair::, 2.3::straight hair::, 1.8::short bob, blunt bangs::, -2::forehead::, hair intakes,",
    "negative": "",
    "id": "my81oqjo",
@@ -143,6 +132,17 @@
    "outfit": "",
    "intro": "난야 | 남성 | 169cm\n\n#무심 #마초 #레몬사탕향",
    "img": "images/1798508772708-3t4g4.png",
+   "gallery": []
+  },
+  {
+   "prompt": "boy, solo, -2::aged up::, bishounen, exceptionally handsome man, 2.7::androgynous beauty::, slim build, 1.4::pale skin::, 1.1::cool-toned skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, 1.4::small face, short nose::, 0.8::big eyes::, sharp teeth, \n\n1.5::pale purple sclera, yellow eyes::, 1.8::white pupils::, goat-like eyes, horizontal rectangular pupils, white eyelashes, 0.7::jitome::,\n\nwhite hair, 2.7::diagonal bangs::, 2::inverted bob::, 1.8::yellow colored tips::, blunt ends, \n\nlow goat ears, soft pink inner ears, small white goat horn on left head, short curved horn, thick horn, 1.5::only left goat horn, no visible right goat horn::,",
+   "negative": "",
+   "id": "my812um3",
+   "title": "염 설",
+   "cat": "NON HUMAN",
+   "outfit": "",
+   "intro": "염 설 | 남성 | 178cm\n\n#차분 #냉정 #메이플향",
+   "img": "images/1798507751547-96t4r.png",
    "gallery": []
   },
   {
