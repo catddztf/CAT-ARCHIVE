@@ -157,17 +157,6 @@
    "gallery": []
   },
   {
-   "prompt": "boy, solo, -2::aged up::, bishounen, exceptionally handsome man, 2::slim build, slender::, 1.5::narrow waist::, 1.3::pale skin::, 1.1::cool toned skin::, 2.5::androgynous beauty::, sharp delicate facial features, refined face, sharp jawline, 1.1::small face::, 0.6::big eyes::, 0.8::short nose::, 1.1::expressionless::, 2::tiny ^-shaped mouth::, \n\nvivid yellow eyes, 1.1::cat-like eyes::, sharp eyes, 0.8::tsurime::, 0.3::jitome::, 1.2::silghtly closed eyes::, 1.4::faintly flushed eyelids::, 0.6::glowing eyes::, 0.6::sanpaku::, black thick slit pupils, \n\n1.8::straight pale mint hair::, 1.5::short hair::, 2::bob cut::, 1.3::short bangs::, black colored tips, 2::hair ears, slightly tilted ears::, silky hair, flowing hair, \n\nthree long claw marks across one eye, three parallel diagonal scars, cat scratch scars, facial scars, scars extending from above the eye to below the eye, healed scars, only three, \n\nthick black leather choker with silver spiky,",
-   "negative": "",
-   "id": "my81bjh6",
-   "title": "온세계",
-   "cat": "MALE",
-   "outfit": "",
-   "intro": "온세계 | 남성 | 167cm",
-   "img": "images/1798508157018-vkanh.png",
-   "gallery": []
-  },
-  {
    "prompt": "boy, solo, -3::aged up::, bishounen, exceptionally handsome man, 2::slim build, slender::, 1.5::narrow waist::, 1.3::pale skin::, 1.1::cool toned skin::, 2.5::androgynous beauty::, sharp delicate facial features, refined face, 1.2::sharp jawline::, 1::small face::, 0.6::big eyes::, 0.3::short nose, small nose::, closed mouth, tiny ㅅ-shaped mouth, 1.5::single snaggletooth::, slightly protruding canine, \n\n2::pale ivory sclera::, 2::void black eyes::, 1.8::only ivory slit pupils::, \n\n0.4::tsurime::, 0.2::jitome::, -2::sanpaku::, 1.5::sharp eyes::, 3::extremely narrow eyes::, 2::long black eyelashes::, 1.3::aegyo sal::, 1.7::faintly flushed eyelids::, 2::short round ivory eyebrows::, soft blush, \n\n2.5::crisp warm ivory eyeliner::, 2.2::defined ivory upper eyeliner::,\n\n2::pale warm beige hair::, 2::medium-length fluffy bob::, 2.2::fluffy wave hair::, 0.6::voluminous hair::, 2.5::blunt bangs::, 1.8::curtain-like side bangs::, 0.2::curled-under hair ends::, -4::forehead::, -1::layered hair, jellyfish cut::, \n\n2::lynx ears, pointed furry ears::,",
    "negative": "",
    "id": "my81mb25",
@@ -176,6 +165,17 @@
    "outfit": "",
    "intro": "",
    "img": "images/1798508659325-9hi3u.png",
+   "gallery": []
+  },
+  {
+   "prompt": "boy, solo, -2::aged up::, bishounen, exceptionally handsome man, 2::slim build, slender::, 1.5::narrow waist::, 1.3::pale skin::, 1.1::cool toned skin::, 2.5::androgynous beauty::, sharp delicate facial features, refined face, sharp jawline, 1.1::small face::, 0.6::big eyes::, 0.8::short nose::, 1.1::expressionless::, 2::tiny ^-shaped mouth::, \n\nvivid yellow eyes, 1.1::cat-like eyes::, sharp eyes, 0.8::tsurime::, 0.3::jitome::, 1.2::silghtly closed eyes::, 1.4::faintly flushed eyelids::, 0.6::glowing eyes::, 0.6::sanpaku::, black thick slit pupils, \n\n1.8::straight pale mint hair::, 1.5::short hair::, 2::bob cut::, 1.3::short bangs::, black colored tips, 2::hair ears, slightly tilted ears::, silky hair, flowing hair, \n\nthree long claw marks across one eye, three parallel diagonal scars, cat scratch scars, facial scars, scars extending from above the eye to below the eye, healed scars, only three, \n\nthick black leather choker with silver spiky,",
+   "negative": "",
+   "id": "my81bjh6",
+   "title": "온세계",
+   "cat": "MALE",
+   "outfit": "",
+   "intro": "온세계 | 남성 | 167cm",
+   "img": "images/1798508157018-vkanh.png",
    "gallery": []
   },
   {
