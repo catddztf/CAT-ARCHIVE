@@ -69,17 +69,6 @@
    "gallery": []
   },
   {
-   "prompt": "boy, solo, -1::aged up::, bishounen, exceptionally handsome man, 2.7::androgynous beauty::, slim build, 1.4::pale skin::, 1.1::cool-toned skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, 1.4::small face, short nose::, 0.8::big eyes::, sharp teeth, \n\nvivid blue hair, hair intake, 1.8::long thick braid, voluminous hair, hair over right shoulder, blunt bangs::, 1.5::long sidelocks::, \n\n1.8::blank eyes, sharp eyes, slightly upturned eyes, narrow eyes, long vivid blue eyelashes::, 1.1::aegyo sal::, sharp teeth, 2::no irises, no pupil::,",
-   "negative": "",
-   "id": "my7zv292",
-   "title": "묘려하",
-   "cat": "MALE",
-   "outfit": "white wing collar shirts, collar half-open, oversized white lab coat, oversized long sleeves, loose-fitting lab coat, lanyard, mid-thigh black shorts, loose leg sleeves, black shoes,",
-   "intro": "묘려하 | 남성 | 185cm\n\n#4차원 #괴짜 #박하향",
-   "img": "images/1798505708582-qq78g.png",
-   "gallery": []
-  },
-  {
    "prompt": "boy, solo, -1::aged up::, bishounen, exceptionally handsome man, 2.7::androgynous beauty::, slim build, 1.4::pale skin::, 1.1::cool-toned skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, 1.4::small face, short nose::, 0.8::big eyes::, sharp teeth, \n\n2::crazy smile::, 0.6::smirk::, \n\n1.5::long vivid cool-mint hair::, 1.8::cool blue-toned hair::, 0.8::muted hair::, 0.5::messy hair::, 0.1::layered hair::, 1.8::straight hair, long sidelocks::, 1.8::6:4 parted bangs, very long side-swept bangs::, 1.8::big single hair intake, only one hair intake::, 0.8::-1::forehead::, \n\n2::glowing vivid skyblue eyes::, 0.7::tsurime::, 1::sanpaku::, 3::three x-mark stitched with right eye::, 1::uneven right eyes::, 1.1::aegyo sal::, 1.2::faintly flushed eyelids::, 2::long eyelashes::,",
    "negative": "",
    "id": "my8234p4",
@@ -88,6 +77,17 @@
    "outfit": "",
    "intro": "피연 | 남성 | 198cm",
    "img": "images/1798509444232-lhs57.png",
+   "gallery": []
+  },
+  {
+   "prompt": "boy, solo, -1::aged up::, bishounen, exceptionally handsome man, 2.7::androgynous beauty::, slim build, 1.4::pale skin::, 1.1::cool-toned skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, 1.4::small face, short nose::, 0.8::big eyes::, sharp teeth, \n\nvivid blue hair, hair intake, 1.8::long thick braid, voluminous hair, hair over right shoulder, blunt bangs::, 1.5::long sidelocks::, \n\n1.8::blank eyes, sharp eyes, slightly upturned eyes, narrow eyes, long vivid blue eyelashes::, 1.1::aegyo sal::, sharp teeth, 2::no irises, no pupil::,",
+   "negative": "",
+   "id": "my7zv292",
+   "title": "묘려하",
+   "cat": "MALE",
+   "outfit": "white wing collar shirts, collar half-open, oversized white lab coat, oversized long sleeves, loose-fitting lab coat, lanyard, mid-thigh black shorts, loose leg sleeves, black shoes,",
+   "intro": "묘려하 | 남성 | 185cm\n\n#4차원 #괴짜 #박하향",
+   "img": "images/1798505708582-qq78g.png",
    "gallery": []
   },
   {
