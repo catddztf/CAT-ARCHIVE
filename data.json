@@ -61,6 +61,17 @@
    "gallery": []
   },
   {
+   "prompt": "boy, solo, -1::aged up::, bishounen, exceptionally handsome man, 2.7::androgynous beauty::, slim build, 1.4::pale skin::, 1.1::cool-toned skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, 1.4::small face, short nose::, 0.8::big eyes::, sharp teeth, \n\n2::crazy smile::, 0.6::smirk::, \n\n1.5::long vivid cool-mint hair::, 1.8::cool blue-toned hair::, 0.8::muted hair::, 0.5::messy hair::, 0.1::layered hair::, 1.8::straight hair, long sidelocks::, 1.8::6:4 parted bangs, very long side-swept bangs::, 1.8::big single hair intake, only one hair intake::, 0.8::-1::forehead::, \n\n2::glowing vivid skyblue eyes::, 0.7::tsurime::, 1::sanpaku::, 3::three x-mark stitched with right eye::, 1::uneven right eyes::, 1.1::aegyo sal::, 1.2::faintly flushed eyelids::, 2::long eyelashes::,",
+   "negative": "",
+   "id": "my8234p4",
+   "title": "피연",
+   "cat": "MALE",
+   "outfit": "",
+   "intro": "피연 | 남성 | 198cm",
+   "img": "images/1798509444232-lhs57.png",
+   "gallery": []
+  },
+  {
    "prompt": "boy, solo,  -1::aged up::, bishounen, exceptionally handsome man, 2::slim build, slender::, 1.3::pale skin::, 1.1::cool toned skin::, 3::androgynous beauty::, sharp delicate facial features, refined face, sharp jawline, 1.3::small face, short nose::, 0.4::big eyes::, languid expression, sleepy, expression, closed mouth, \n\n1.5::crimson red eyes::, -2::sanpaku::, sharp eyes, 0.8::sleepy eyes::, half-closed eyes, long eyeline, 2::long eyelashes::, 0.9::aegyo sal::, 1.2::faintly flushed eyelids::, \n\n1.5::deep navy blue hair::, 1.3::dark muted indigo hair::, 2::medium hair::, 2.5::straight hair::, 1.5::right swept asymmetrical bangs::, single hair intake, medium sidelocks, \n1.5::(one simple black cat hair clipon left side, two white round eye)::, black choker,",
    "negative": "",
    "id": "my7zdeq7",
@@ -71,17 +82,6 @@
    "thumb": "images/1798504919287-zawwj.png",
    "gallery": [],
    "img": "images/1798504932640-pe8qy.png"
-  },
-  {
-   "prompt": "boy, solo, -1::aged up::, bishounen, exceptionally handsome man, 2.7::androgynous beauty::, slim build, 1.4::pale skin::, 1.1::cool-toned skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, 1.4::small face, short nose::, 0.8::big eyes::, sharp teeth, \n\n2::crazy smile::, 0.6::smirk::, \n\n1.5::long vivid cool-mint hair::, 1.8::cool blue-toned hair::, 0.8::muted hair::, 0.5::messy hair::, 0.1::layered hair::, 1.8::straight hair, long sidelocks::, 1.8::6:4 parted bangs, very long side-swept bangs::, 1.8::big single hair intake, only one hair intake::, 0.8::-1::forehead::, \n\n2::glowing vivid skyblue eyes::, 0.7::tsurime::, 1::sanpaku::, 3::three x-mark stitched with right eye::, 1::uneven right eyes::, 1.1::aegyo sal::, 1.2::faintly flushed eyelids::, 2::long eyelashes::,",
-   "negative": "",
-   "id": "my8234p4",
-   "title": "피연",
-   "cat": "MALE",
-   "outfit": "",
-   "intro": "피연 | 남성 | 198cm",
-   "img": "images/1798509444232-lhs57.png",
-   "gallery": []
   },
   {
    "prompt": "boy, solo, -2::aged up::, bishounen, exceptionally handsome man, 2::slim build, slender::, 1.3::pale white skin::, 1.2::cool toned skin::, 2.5::androgynous beauty::, sharp delicate facial features, refined face, sharp jawline, 0.6::big eyes::, closed mouth, lovely, languid expression, bright smile, \n\n1.5::crimson red eyes::, -2::sanpaku::, 0.4::tsurime::, sharp eyes, half-closed eyes, long eyeline, 2::long pale sky blue eyelashes::, 0.9::aegyo sal::, 1.2::faintly flushed eyelids::, soft pink lip, \n\n1.5::pale sky blue hair::, 2::very long hair::, 3::straight hair::, 2::blunt bangs::, hair intake, 1.8::long sidelocks::, 2.5::blush pink colored inner hair::, -2::hime cut, forehead, short sidelocks::,",
