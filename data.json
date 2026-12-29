@@ -140,17 +140,6 @@
    "gallery": []
   },
   {
-   "prompt": "boy, solo, -3::aged up::, bishounen, exceptionally handsome man, 2::slim build, slender::, 1.5::narrow waist::, 1.3::pale white skin::, 1.1::cool toned skin::, 2.5::androgynous beauty::, sharp delicate facial features, refined face, sharp jawline, 0.9::small face::, 0.4::big eyes::, closed mouth, expressionless, \n\n2::vivid teal eyes::, -2::sanpaku::, 0.6::tsurime::,  1.5::sharp eyes::, 2::narrow eyes::, 1.6::half-closed eyes::, sleepy eyes, long eyeline, 2::long yellow eyelashes::, 1.1::aegyo sal::, 1.5::faintly flushed eyelids::, \n\n1.5::vivid yellow hair::, 2.3::straight hair::, 1.8::short bob, blunt bangs::, -2::forehead::, hair intakes,",
-   "negative": "",
-   "id": "my81oqjo",
-   "title": "난야",
-   "cat": "MALE",
-   "outfit": "",
-   "intro": "난야 | 남성 | 169cm\n\n#무심 #마초 #레몬사탕향",
-   "img": "images/1798508772708-3t4g4.png",
-   "gallery": []
-  },
-  {
    "prompt": "boy, solo, bishounen, exceptionally handsome man, 1.8::slim build::, 1.3::pale skin::, 1.1::cool-toned skin::, 2.7::androgynous beauty::, sharp delicate facial features, refined face, sharp jawline, 0.9::small face::, 0.6::big eyes, short nose::, languid expression, expressionless, closed mouth,\n\n2::solid black eyes, black pupils::, -1::sanpaku::, 0.3::tsurime::, sharp eyes, 0.8::sleepy eyes::, 0.7::half-closed eyes::, 1.2::narrow eyes::, long eyeline, 2::long eyelashes::, 1.2::aegyo sal::, 1.3::faintly flushed eyelids::,\n\npitch black hair, short straight hair, straight bangs, 0.8::hair between eyes::, -0.5::wolf cut::, 1.5::short back nape, blunt bangs::, 1.4::voluminous hair::, -3:: forehead, sidelocks::,",
    "negative": "",
    "id": "my82lrv2",
@@ -159,6 +148,17 @@
    "outfit": "",
    "intro": "안화 | 남자 | 183cm",
    "img": "images/1798510314062-wnzd0.png",
+   "gallery": []
+  },
+  {
+   "prompt": "boy, solo, -3::aged up::, bishounen, exceptionally handsome man, 2::slim build, slender::, 1.5::narrow waist::, 1.3::pale white skin::, 1.1::cool toned skin::, 2.5::androgynous beauty::, sharp delicate facial features, refined face, sharp jawline, 0.9::small face::, 0.4::big eyes::, closed mouth, expressionless, \n\n2::vivid teal eyes::, -2::sanpaku::, 0.6::tsurime::,  1.5::sharp eyes::, 2::narrow eyes::, 1.6::half-closed eyes::, sleepy eyes, long eyeline, 2::long yellow eyelashes::, 1.1::aegyo sal::, 1.5::faintly flushed eyelids::, \n\n1.5::vivid yellow hair::, 2.3::straight hair::, 1.8::short bob, blunt bangs::, -2::forehead::, hair intakes,",
+   "negative": "",
+   "id": "my81oqjo",
+   "title": "난야",
+   "cat": "MALE",
+   "outfit": "",
+   "intro": "난야 | 남성 | 169cm\n\n#무심 #마초 #레몬사탕향",
+   "img": "images/1798508772708-3t4g4.png",
    "gallery": []
   },
   {
