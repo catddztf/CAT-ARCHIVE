@@ -8,6 +8,7 @@
  "accent": "#ff001e",
  "tmpl": {
   "prompt": "",
+  "outfit": "",
   "negative": ""
  },
  "chars": [
@@ -274,5 +275,7 @@
    "MALE",
    "FEMALE"
   ]
- }
+ },
+ "bg": "images/1798511116776-x821e.jpg",
+ "hero": "images/1798511114209-bzaya.png"
 }
