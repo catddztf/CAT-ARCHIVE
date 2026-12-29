@@ -46,16 +46,6 @@
    "gallery": []
   },
   {
-   "prompt": "girl, solo, 2::aged up::, exceptionally beautiful woman, slender elegant figure, 0.9::mature female::, 1.3::pale skin::, sharp delicate facial features, 1.2::refined face, slightly narrow face::, one scar across left eye, \n\n2::whtie eyes, vivid red pupils::, -2::sanpaku::, 1.3::sharp eyes::, 1.2::narrow eyes::, 0.5::tsurime::, long eyeline, 2::long eyelashes::, 0.9::aegyo sal::, \n\nlong pale ash blonde hair, 2::shaggy layered cut hair::, 1.2::cascading layers::, 0.9::smooth straight hair::, 1::voluminous hair::, 0.7::long curtain bangs::, 1.3::side swept bangs:: 1.3::long face-framing layers::, 1.1::medium-length side bangs::, feathered front layers, 1.3::wispy tapered ends::, 1.3::outward flipped ends::, flowing hair,",
-   "negative": "",
-   "id": "my7yg1ms",
-   "title": "도살연",
-   "cat": "FEMALE",
-   "outfit": "",
-   "intro": "도살연 | 여성 | 179cm\n\n#사이코패스 #광기\n\n보드카향",
-   "gallery": []
-  },
-  {
    "prompt": "boy, solo, bishounen, exceptionally handsome man, 0.7::decadent handsome appearance::, 1.3::pale skin::, 0.9::sharp facial features::, defined sharp jawline, slightly narrow face, broad shoulders, \n\nlight-blonde hair, pale golden blonde hair, 1.7::short  hair::, 1.1::straight hair::, 1.8::asymmetrical bangs::, 1.3::voluminous hair::, -2::wolf cut::, \n\n0.2::jitome::, sharp eyes, 1.1::narrow eyes::, 0.7::half-closed eyes::, 2::solid black irises, black pupils::, -2::sanpaku::, \n\n1.8::one small hoop ear piercing::,",
    "negative": "",
    "id": "my7yjkhy",
@@ -63,6 +53,16 @@
    "cat": "I & A",
    "outfit": "",
    "intro": "이안 킹슬리 | 남성 | 196cm\n\n#아기 고양이 #울보\n\nzeta 수월 님 아스란 中",
+   "gallery": []
+  },
+  {
+   "prompt": "girl, solo, 2::aged up::, exceptionally beautiful woman, slender elegant figure, 0.9::mature female::, 1.3::pale skin::, sharp delicate facial features, 1.2::refined face, slightly narrow face::, one scar across left eye, \n\n2::whtie eyes, vivid red pupils::, -2::sanpaku::, 1.3::sharp eyes::, 1.2::narrow eyes::, 0.5::tsurime::, long eyeline, 2::long eyelashes::, 0.9::aegyo sal::, \n\nlong pale ash blonde hair, 2::shaggy layered cut hair::, 1.2::cascading layers::, 0.9::smooth straight hair::, 1::voluminous hair::, 0.7::long curtain bangs::, 1.3::side swept bangs:: 1.3::long face-framing layers::, 1.1::medium-length side bangs::, feathered front layers, 1.3::wispy tapered ends::, 1.3::outward flipped ends::, flowing hair,",
+   "negative": "",
+   "id": "my7yg1ms",
+   "title": "도살연",
+   "cat": "FEMALE",
+   "outfit": "",
+   "intro": "도살연 | 여성 | 179cm\n\n#사이코패스 #광기\n\n보드카향",
    "gallery": []
   }
  ],
