@@ -108,17 +108,6 @@
    "img": "images/1798505348539-gcool.png"
   },
   {
-   "prompt": "boy, bishounen, exceptionally handsome man, androgynous beauty, slim build, pale skin, seductive appearance, androgynous beauty, \n\ndelicate facial features, refined face,\n\n2::pale purple eyes::, narrow eyes, half-lidded eyes, languid gaze, 1.5::extremely long blush pink eyelashes::, slightly droopy eyes, naturally alluring eyes, faintly flushed eyelids, sensual expression, effortlessly seductive, languid and mysterious aura, \n\npale blush pink hair, soft dusty pink hair, medium hair, silky hair, 1.5::fluffy layered hair::, voluminous hair, slightly messy hair, soft hair strands framing face, elegant hairstyle, -2::forehead::\n\nslender neck, visible collarbones, slender elegant physique, samll dark crimson kanji tattoo reading \"愛\" on the back of the neck, small dark crimson kanji tattoo reading \"愛\" on one side of the waist,",
-   "negative": "",
-   "id": "my7zqets",
-   "title": "채미서",
-   "cat": "MALE",
-   "outfit": "",
-   "intro": "채미서 | 남성 | 176cm\n\n#나른 #몽롱 #플로럴향",
-   "img": "images/1798505491600-8suvu.png",
-   "gallery": []
-  },
-  {
    "prompt": "boy, solo, adult male, deep sea cosmic cat spirit, 2.7::ethereal androgynous beauty::, 2::slim build, slender::, slender graceful body, 1.2::cool pale skin::, 1.1::delicate sharp facial features::, refined face, sharp jawline, 1.3::short nose::, closed mouth, \n\n1.8::deep midnight blue hair with luminous icy cyan inner hair::, 0.5::short hair::, 0.5::jellyfish haircut::, 0.4::wolf cut::, 2::long back nape, waist-length back hair::, 1.4::silky curved bangs::, 1.3::big single hair intake, only one hair intake::, 1.8::short sidelocks::, 1.3::voluminous crown::, 0.4::messy hair::, -2::forehead, hime cut::, \n\n1.7::glowing magenta eyes with narrow feline pupils::, 0.7::tsurime::, 1.1::big eyes::, slightly upturned eyes, 0.5::narrow eyes::, 2::long pale blue eyelashes::, 1.3::aegyo sal::, subtle indifferent expression,\n\n1.8::translucent dark blue feline ears with bioluminescent edges::, long flowing transparent cat tail containing miniature galaxies and luminous particles, black choker, \n\ndelicate glowing small waterdrop markings beneath eyes,",
    "outfit": "",
    "negative": "",
@@ -127,6 +116,17 @@
    "cat": "OWNER",
    "intro": "미미",
    "img": "images/1798511648921-em3jy.png",
+   "gallery": []
+  },
+  {
+   "prompt": "boy, bishounen, exceptionally handsome man, androgynous beauty, slim build, pale skin, seductive appearance, androgynous beauty, \n\ndelicate facial features, refined face,\n\n2::pale purple eyes::, narrow eyes, half-lidded eyes, languid gaze, 1.5::extremely long blush pink eyelashes::, slightly droopy eyes, naturally alluring eyes, faintly flushed eyelids, sensual expression, effortlessly seductive, languid and mysterious aura, \n\npale blush pink hair, soft dusty pink hair, medium hair, silky hair, 1.5::fluffy layered hair::, voluminous hair, slightly messy hair, soft hair strands framing face, elegant hairstyle, -2::forehead::\n\nslender neck, visible collarbones, slender elegant physique, samll dark crimson kanji tattoo reading \"愛\" on the back of the neck, small dark crimson kanji tattoo reading \"愛\" on one side of the waist,",
+   "negative": "",
+   "id": "my7zqets",
+   "title": "채미서",
+   "cat": "MALE",
+   "outfit": "",
+   "intro": "채미서 | 남성 | 176cm\n\n#나른 #몽롱 #플로럴향",
+   "img": "images/1798505491600-8suvu.png",
    "gallery": []
   },
   {
