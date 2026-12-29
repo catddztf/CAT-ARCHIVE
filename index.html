@@ -100,6 +100,8 @@ textarea[readonly]{margin:4px 0 10px;resize:vertical}
 .win .p{text-align:left;margin:6px 0 0}
 .like>b{color:#ff4d5e}
 .stage .ph{background:none}
+header .f{font-weight:700;color:#ff3348}
+.win.menu{margin:0 0 14px}
 </style>
 </head>
 <body>
@@ -192,6 +194,8 @@ function edit(type,id){
   if(el.more){item.gallery=[...(item.gallery||[])];for(const f of el.more.files)item.gallery.push(await upload(f))}
   await commit({...D,[type]:id?D[type].map(x=>x.id===id?item:x):[...D[type],item]});
  });
+ const chips=catList(type).map(c=>`<button type="button" data-do="pick" data-id="${esc(c)}">${esc(c)}</button>`).join('');
+ if(chips)dlg.querySelector('[name=cat]').closest('label').insertAdjacentHTML('afterend',`<div class="row">${chips}</div>`);
 }
 function settings(){
  form('사이트 설정',[['name','내 이름','',D.about.name],['text','내 소개','area',D.about.text],['img','프로필 이미지','file'],['hero','메인 화면 캐릭터 사진','file'],['bg','메인 화면 배경 사진','file'],['lines','캐릭터 대사 (한 줄에 하나)','area',D.lines||LINES],['like','LIKE (한 줄에 하나)','area',D.like],['hate','HATE (한 줄에 하나)','area',D.hate],['meows','고양이 멘트 (한 줄에 하나)','area',D.meows||MEOWS.join('\n')],['sns','SNS 링크 (한 줄에 하나: 이름 | 주소)','area',D.sns],['accent','포인트 색 (빨강 #e0243a / 파랑 #1f5eff)','color',D.accent],['p','캐릭터 기본 외형 양식','area',D.tmpl.prompt],['o','캐릭터 기본 의상 양식','area',D.tmpl.outfit],['n','캐릭터 기본 네거티브 양식','area',D.tmpl.negative]],async el=>{
@@ -213,6 +217,17 @@ async function move(type,id,dir){
  moving=true;
  const arr=[...D[type]],i=arr.indexOf(v[a]),j=arr.indexOf(other);[arr[i],arr[j]]=[arr[j],arr[i]];
  try{await commit({...D,[type]:arr})}catch(e){alert(e.message)}
+ moving=false;
+}
+function catList(type){
+ const o=D.catOrder?.[type]||[],rank=c=>o.includes(c)?o.indexOf(c):o.length;
+ return [...new Set(D[type].map(x=>x.cat||'기타'))].sort((a,b)=>rank(a)-rank(b));
+}
+async function moveCat(type,dir){
+ const list=catList(type),i=list.indexOf(cat),j=i+dir;
+ if(moving||i<0||!list[j])return;
+ moving=true;[list[i],list[j]]=[list[j],list[i]];
+ try{await commit({...D,catOrder:{...D.catOrder,[type]:list}})}catch(e){alert(e.message)}
  moving=false;
 }
 function cards(type){
@@ -246,9 +261,9 @@ function render(){
   if(!x){main.innerHTML='<p>프롬프트를 찾을 수 없어요.</p>';return}
   main.innerHTML=`<button data-go="prompts">목록으로</button><br><br><div class="hero">${pic(x.img,x.title)}<div><p>${esc(x.cat)}</p><h2>${esc(x.title)}</h2>${tools('prompts',x.id)}${boxes(x)}</div></div>`;
  }else{
-  const cats=['전체',...new Set(D[page].map(x=>x.cat||'기타'))];
+  const cats=['전체',...catList(page)];
   if(!cats.includes(cat))cat='전체';
-  main.innerHTML=`<h2>${TYPES[page]}</h2><div class="row">${cats.map(c=>`<button data-do="cat" data-id="${esc(c)}" class="${c===cat?'on':''}">${esc(c)}</button>`).join('')}</div><input id="q" type="search" placeholder="${page==='chars'?'캐릭터 이름':'제목'} 검색" value="${esc(query)}">${gh?`<div class="row"><button data-do="edit" data-t="${page}">새로 추가</button></div>`:'<br><br>'}<div class="grid ${page}" id="list"></div>`;
+  main.innerHTML=`<h2>${TYPES[page]}</h2><div class="row">${cats.map(c=>`<button data-do="cat" data-id="${esc(c)}" class="${c===cat?'on':''}">${esc(c)}</button>`).join('')}</div>${gh&&cat!=='전체'?`<div class="row">카테고리 순서 <button data-do="catmove" data-t="${page}" data-k="-1" aria-label="카테고리 앞으로">◀</button><button data-do="catmove" data-t="${page}" data-k="1" aria-label="카테고리 뒤로">▶</button></div>`:''}<input id="q" type="search" placeholder="${page==='chars'?'캐릭터 이름':'제목'} 검색" value="${esc(query)}">${gh?`<div class="row"><button data-do="edit" data-t="${page}">새로 추가</button></div>`:'<br><br>'}<div class="grid ${page}" id="list"></div>`;
   $('#q').oninput=e=>{query=e.target.value;cards(page)};cards(page);
  }
 }
@@ -293,6 +308,8 @@ document.onclick=async e=>{
  if(go){cat='전체';query='';location.hash=go;return}
  const find=()=>[...D.chars,...D.prompts].find(x=>x.id===id);
  if(act==='close')dlg.close();
+ if(act==='pick')dlg.querySelector('[name=cat]').value=id;
+ if(act==='catmove')moveCat(type,+k);
  if(act==='move')move(type,id,+k);
  if(act==='login')login();
  if(act==='reset'){localStorage.removeItem(VAULT);dlg.close();login()}
