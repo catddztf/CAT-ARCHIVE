@@ -157,17 +157,6 @@
    "gallery": []
   },
   {
-   "prompt": "boy, bishounen, exceptionally handsome man, 1.7::androgynous beauty::, slim build, 1.3::pale skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, \n\ncrimson-pink hair, 0.3::wolf cut::, 1.1::short back nape::, {hair slicked back, forehead}, \n\nslightly upturned eyes, crimson-pink eyelashes, (right eye: pale pink iris, pale red gradient iris, {black slit pupil}), (left eye:solid black iris, {glowing crimson heart-shaped pupil}, 1.8::black sclera::),",
-   "negative": "",
-   "id": "my80jxlo",
-   "title": "LOVE",
-   "cat": "NON HUMAN",
-   "outfit": "white dress shirt, black necktie, black vest, black jacket,",
-   "intro": "LOVE | 남성 | 193cm\n\n#다정 #능글 #와인향",
-   "img": "images/1798506868956-eveg7.png",
-   "gallery": []
-  },
-  {
    "prompt": "boy, bishounen, exceptionally handsome man, androgynous beauty,  \nslender, red skin, androgynous beauty, sharp delicate facial features, \nsharp eyes, long eyeline, white eyelashes, vivid yellow eyes, \n2::white fluffy messy bob cut, small cone hair bun. hair over one eye(left side)::,\nvery sharp teeth, 2::long sharp nails::, \nvivid blue Tassel Earrings,",
    "negative": "",
    "id": "my810cp9",
@@ -176,6 +165,17 @@
    "outfit": "white and blue traditional god robe,",
    "intro": "반류아 | 남성 | 177cm\n\n#장난꾸러기 #군림자",
    "img": "images/1798507635021-7rfx3.png",
+   "gallery": []
+  },
+  {
+   "prompt": "boy, bishounen, exceptionally handsome man, 1.7::androgynous beauty::, slim build, 1.3::pale skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, \n\ncrimson-pink hair, 0.3::wolf cut::, 1.1::short back nape::, {hair slicked back, forehead}, \n\nslightly upturned eyes, crimson-pink eyelashes, (right eye: pale pink iris, pale red gradient iris, {black slit pupil}), (left eye:solid black iris, {glowing crimson heart-shaped pupil}, 1.8::black sclera::),",
+   "negative": "",
+   "id": "my80jxlo",
+   "title": "LOVE",
+   "cat": "NON HUMAN",
+   "outfit": "white dress shirt, black necktie, black vest, black jacket,",
+   "intro": "LOVE | 남성 | 193cm\n\n#다정 #능글 #와인향",
+   "img": "images/1798506868956-eveg7.png",
    "gallery": []
   },
   {
