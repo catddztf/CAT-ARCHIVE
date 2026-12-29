@@ -151,17 +151,6 @@
    "img": "images/1798507305513-s0glz.png"
   },
   {
-   "prompt": "boy, bishounen, exceptionally handsome man, androgynous beauty, youthful appearance, delicate facial features, pale skin, nose blush, \n\nblack hair, short fluffy hair, voluminous hair, 1.5::rounded hairstyle::, heavily layered hair, 2::thick wavy bangs, voluminous swept bangs, overlapping curved bangs, side-swept fringe::, 1.4::curled hair ends, outward flipped hair tips, feathered layers, fluffy side locks::, curled sideburns, tousled hair, wispy hair strands, \n\npale pink irises, glossy eyes, sleepy gaze, slightly droopy eyes, 1.7::extremely long black eyelashes, faintly flushed eyelids::, 1.5::aegyo sal::, \n\nbig black rabbit ears, soft fluffy long upright rabbit ears, soft pink inner ears, small fluffy black rabbit tail,",
-   "negative": "",
-   "id": "my80vova",
-   "title": "도 연",
-   "cat": "NON HUMAN",
-   "outfit": "black gothic lolita inspired outfit, large pale pink satin ribbon wrapped around side neck, 3::oversized satin bow tied at the left side of the neck::, distinctly off-center ribbon knot,  3::bow facing sideways::, \n\nblack blouse, bib collar, bell sleeves, sleeves past wrists, white lace gloves",
-   "intro": "도 연 | 남성 | 167cm\n\n#새침 #도도 #튤립향",
-   "img": "images/1798507417510-kx23j.png",
-   "gallery": []
-  },
-  {
    "prompt": "girl, solo, exceptionally beautiful woman,  \nslender elegant figure, pale skin, 0.7::baby face::, sharp delicate facial features, refined face, slightly narrow face, aloof expression, expressionless, closed mouth, \n\n2::solid black eyes, black pupils::, -1::sanpaku::, sharp eyes, 0.8::sleepy eyes::, half-closed eyes, long eyeline, 2::long eyelashes::, 0.9::aegyo sal::, \n\npitch black hair, very long straight hair, very long hair past the waist, straight bangs, 2::long sidelocks::, 2::closed mouth::,",
    "negative": "",
    "id": "my82jlda",
@@ -170,6 +159,17 @@
    "outfit": "",
    "intro": "안화 | 여성 | 164cm\n\n#무심 #무뚝뚝",
    "img": "images/1798510212334-11mcf.png",
+   "gallery": []
+  },
+  {
+   "prompt": "boy, bishounen, exceptionally handsome man, androgynous beauty, youthful appearance, delicate facial features, pale skin, nose blush, \n\nblack hair, short fluffy hair, voluminous hair, 1.5::rounded hairstyle::, heavily layered hair, 2::thick wavy bangs, voluminous swept bangs, overlapping curved bangs, side-swept fringe::, 1.4::curled hair ends, outward flipped hair tips, feathered layers, fluffy side locks::, curled sideburns, tousled hair, wispy hair strands, \n\npale pink irises, glossy eyes, sleepy gaze, slightly droopy eyes, 1.7::extremely long black eyelashes, faintly flushed eyelids::, 1.5::aegyo sal::, \n\nbig black rabbit ears, soft fluffy long upright rabbit ears, soft pink inner ears, small fluffy black rabbit tail,",
+   "negative": "",
+   "id": "my80vova",
+   "title": "도 연",
+   "cat": "NON HUMAN",
+   "outfit": "black gothic lolita inspired outfit, large pale pink satin ribbon wrapped around side neck, 3::oversized satin bow tied at the left side of the neck::, distinctly off-center ribbon knot,  3::bow facing sideways::, \n\nblack blouse, bib collar, bell sleeves, sleeves past wrists, white lace gloves",
+   "intro": "도 연 | 남성 | 167cm\n\n#새침 #도도 #튤립향",
+   "img": "images/1798507417510-kx23j.png",
    "gallery": []
   },
   {
