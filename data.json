@@ -39,17 +39,6 @@
    "thumb": "images/1798510012637-ly5oe.png"
   },
   {
-   "prompt": "girl, solo, exceptionally beautiful woman,  \nslender elegant figure, pale skin, 0.7::baby face::, sharp delicate facial features, refined face, slightly narrow face, aloof expression, expressionless, closed mouth, \n\n2::solid black eyes, black pupils::, -1::sanpaku::, sharp eyes, 0.8::sleepy eyes::, half-closed eyes, long eyeline, 2::long eyelashes::, 0.9::aegyo sal::, \n\npitch black hair, very long straight hair, very long hair past the waist, straight bangs, 2::long sidelocks::, 2::closed mouth::,",
-   "negative": "",
-   "id": "my82jlda",
-   "title": "안화",
-   "cat": "I & A",
-   "outfit": "",
-   "intro": "안화 | 여성 | 164cm\n\n#무심 #무뚝뚝",
-   "img": "images/1798510212334-11mcf.png",
-   "gallery": []
-  },
-  {
    "prompt": "boy, solo, -1::aged up::, bishounen, exceptionally handsome man, 2.7::androgynous beauty::, slim build, 1.4::pale skin::, 1.1::cool-toned skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, 1.4::small face, short nose::, 0.8::big eyes::, sharp teeth, \n\n2::crazy smile::, 0.6::smirk::, \n\n1.5::long vivid cool-mint hair::, 1.8::cool blue-toned hair::, 0.8::muted hair::, 0.5::messy hair::, 0.1::layered hair::, 1.8::straight hair, long sidelocks::, 1.8::6:4 parted bangs, very long side-swept bangs::, 1.8::big single hair intake, only one hair intake::, 0.8::-1::forehead::, \n\n2::glowing vivid skyblue eyes::, 0.7::tsurime::, 1::sanpaku::, 3::three x-mark stitched with right eye::, 1::uneven right eyes::, 1.1::aegyo sal::, 1.2::faintly flushed eyelids::, 2::long eyelashes::,",
    "negative": "",
    "id": "my8234p4",
@@ -58,6 +47,17 @@
    "outfit": "",
    "intro": "피연 | 남성 | 198cm",
    "img": "images/1798509444232-lhs57.png",
+   "gallery": []
+  },
+  {
+   "prompt": "girl, solo, exceptionally beautiful woman,  \nslender elegant figure, pale skin, 0.7::baby face::, sharp delicate facial features, refined face, slightly narrow face, aloof expression, expressionless, closed mouth, \n\n2::solid black eyes, black pupils::, -1::sanpaku::, sharp eyes, 0.8::sleepy eyes::, half-closed eyes, long eyeline, 2::long eyelashes::, 0.9::aegyo sal::, \n\npitch black hair, very long straight hair, very long hair past the waist, straight bangs, 2::long sidelocks::, 2::closed mouth::,",
+   "negative": "",
+   "id": "my82jlda",
+   "title": "안화",
+   "cat": "I & A",
+   "outfit": "",
+   "intro": "안화 | 여성 | 164cm\n\n#무심 #무뚝뚝",
+   "img": "images/1798510212334-11mcf.png",
    "gallery": []
   },
   {
