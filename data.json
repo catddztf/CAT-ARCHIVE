@@ -146,17 +146,6 @@
    "gallery": []
   },
   {
-   "prompt": "boy, bishounen, exceptionally handsome man, 1.7::androgynous beauty::, slim build, 1.3::pale skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, \n\ncrimson-pink hair, 0.3::wolf cut::, 1.1::short back nape::, {hair slicked back, forehead}, \n\nslightly upturned eyes, crimson-pink eyelashes, (right eye: pale pink iris, pale red gradient iris, {black slit pupil}), (left eye:solid black iris, {glowing crimson heart-shaped pupil}, 1.8::black sclera::),",
-   "negative": "",
-   "id": "my80jxlo",
-   "title": "LOVE",
-   "cat": "NON HUMAN",
-   "outfit": "white dress shirt, black necktie, black vest, black jacket,",
-   "intro": "LOVE | 남성 | 193cm\n\n#다정 #능글 #와인향",
-   "img": "images/1798506868956-eveg7.png",
-   "gallery": []
-  },
-  {
    "prompt": "boy, solo, -3::aged up::, bishounen, exceptionally handsome man, 2::slim build, slender::, 1.5::narrow waist::, 1.3::pale skin::, 1.1::cool toned skin::, 2.5::androgynous beauty::, sharp delicate facial features, refined face, 1.2::sharp jawline::, 1::small face::, 0.6::big eyes::, 0.3::short nose, small nose::, closed mouth, tiny ㅅ-shaped mouth, 1.5::single snaggletooth::, slightly protruding canine, \n\n2::pale ivory sclera::, 2::void black eyes::, 1.8::only ivory slit pupils::, \n\n0.4::tsurime::, 0.2::jitome::, -2::sanpaku::, 1.5::sharp eyes::, 3::extremely narrow eyes::, 2::long black eyelashes::, 1.3::aegyo sal::, 1.7::faintly flushed eyelids::, 2::short round ivory eyebrows::, soft blush, \n\n2.5::crisp warm ivory eyeliner::, 2.2::defined ivory upper eyeliner::,\n\n2::pale warm beige hair::, 2::medium-length fluffy bob::, 2.2::fluffy wave hair::, 0.6::voluminous hair::, 2.5::blunt bangs::, 1.8::curtain-like side bangs::, 0.2::curled-under hair ends::, -4::forehead::, -1::layered hair, jellyfish cut::, \n\n2::lynx ears, pointed furry ears::,",
    "negative": "",
    "id": "my81mb25",
@@ -165,6 +154,17 @@
    "outfit": "",
    "intro": "",
    "img": "images/1798508659325-9hi3u.png",
+   "gallery": []
+  },
+  {
+   "prompt": "boy, bishounen, exceptionally handsome man, 1.7::androgynous beauty::, slim build, 1.3::pale skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, \n\ncrimson-pink hair, 0.3::wolf cut::, 1.1::short back nape::, {hair slicked back, forehead}, \n\nslightly upturned eyes, crimson-pink eyelashes, (right eye: pale pink iris, pale red gradient iris, {black slit pupil}), (left eye:solid black iris, {glowing crimson heart-shaped pupil}, 1.8::black sclera::),",
+   "negative": "",
+   "id": "my80jxlo",
+   "title": "LOVE",
+   "cat": "NON HUMAN",
+   "outfit": "white dress shirt, black necktie, black vest, black jacket,",
+   "intro": "LOVE | 남성 | 193cm\n\n#다정 #능글 #와인향",
+   "img": "images/1798506868956-eveg7.png",
    "gallery": []
   },
   {
