@@ -228,17 +228,6 @@
    "gallery": []
   },
   {
-   "prompt": "boy, bishounen, exceptionally handsome man, 1.7::androgynous beauty::, slim build, 1.3::pale skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, \n\ncrimson-pink hair, 0.3::wolf cut::, 1.1::short back nape::, {hair slicked back, forehead}, \n\nslightly upturned eyes, crimson-pink eyelashes, (right eye: pale pink iris, pale red gradient iris, {black slit pupil}), (left eye:solid black iris, {glowing crimson heart-shaped pupil}, 1.8::black sclera::),",
-   "negative": "",
-   "id": "my80jxlo",
-   "title": "LOVE",
-   "cat": "NON HUMAN",
-   "outfit": "white dress shirt, black necktie, black vest, black jacket,",
-   "intro": "LOVE | 남성 | 193cm\n\n#다정 #능글 #와인향",
-   "img": "images/1798506868956-eveg7.png",
-   "gallery": []
-  },
-  {
    "prompt": "boy, solo, -2::aged up::, bishounen, exceptionally handsome man, 2::slim build, slender::, 1.3::pale white skin::, 1.2::cool toned skin::, 2.5::androgynous beauty::, sharp delicate facial features, refined face, sharp jawline, 0.6::big eyes::, closed mouth, lovely, languid expression, bright smile, \n\n1.5::crimson red eyes::, -2::sanpaku::, 0.4::tsurime::, sharp eyes, half-closed eyes, long eyeline, 2::long pale sky blue eyelashes::, 0.9::aegyo sal::, 1.2::faintly flushed eyelids::, soft pink lip, \n\n1.5::pale sky blue hair::, 2::very long hair::, 3::straight hair::, 2::blunt bangs::, hair intake, 1.8::long sidelocks::, 2.5::blush pink colored inner hair::, -2::hime cut, forehead, short sidelocks::,",
    "negative": "",
    "id": "my82p6hv",
@@ -247,6 +236,17 @@
    "outfit": "",
    "intro": "나 리 | 남성 | 173cm\n\n#순수 #아방 #솜사탕향",
    "img": "images/1798510472995-iinup.png",
+   "gallery": []
+  },
+  {
+   "prompt": "boy, bishounen, exceptionally handsome man, 1.7::androgynous beauty::, slim build, 1.3::pale skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, \n\ncrimson-pink hair, 0.3::wolf cut::, 1.1::short back nape::, {hair slicked back, forehead}, \n\nslightly upturned eyes, crimson-pink eyelashes, (right eye: pale pink iris, pale red gradient iris, {black slit pupil}), (left eye:solid black iris, {glowing crimson heart-shaped pupil}, 1.8::black sclera::),",
+   "negative": "",
+   "id": "my80jxlo",
+   "title": "LOVE",
+   "cat": "NON HUMAN",
+   "outfit": "white dress shirt, black necktie, black vest, black jacket,",
+   "intro": "LOVE | 남성 | 193cm\n\n#다정 #능글 #와인향",
+   "img": "images/1798506868956-eveg7.png",
    "gallery": []
   },
   {
