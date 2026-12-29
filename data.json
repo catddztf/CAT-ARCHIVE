@@ -80,17 +80,6 @@
    "gallery": []
   },
   {
-   "prompt": "boy, solo, -2::aged up::, bishounen, exceptionally handsome man, 2::slim build, slender::, 1.3::pale skin::, 1.1::cool toned skin::, 3::androgynous beauty::, sharp delicate facial features, refined face, sharp jawline, 0.9::small face::, 0.4::big eyes::, closed mouth,  \n\n2::muted pink eyes::, -1::sanpaku::, sharp eyes, 1.8::cat-likes eyes::, 0.8::tsurime::, 0.9::narrow eyes::, 0.5::round eyes::, long eyeline, 2::long eyelashes::, 1.3::aegyo sal::, 1.2::faintly flushed eyelids::, 0.7::soft blush::, \n\nblack hair, 4::long straight back hair::, 2::one long thick high side ponytail on left side::, 1.5::side ponytail tied with a soft purple ribbon::, long flowing ribbon tails, 1.5::blunt bangs, straight bangs::, finely separated bangs, neatly trimmed bangs, -2::sidelocks, exposed forehead, only ponytail, no back hair::,\n\n1.5::single snaggletooth::, slightly protruding canine,",
-   "negative": "",
-   "id": "my81f45d",
-   "title": "신헤아",
-   "cat": "MALE",
-   "outfit": "",
-   "intro": "신헤아 | 남성 | 170cm\n\n#아방 #햇살 #라즈베리향",
-   "gallery": [],
-   "img": "images/1798508335862-rmfuz.png"
-  },
-  {
    "prompt": "boy, bishounen, exceptionally handsome man, androgynous beauty, slim build, pale skin, 2::short light yellow blonde hair::, 1.5::extremely spiky hair, wildly spiked hair radiating outward in all directions, sharp pointed hair tips, numerous long angular spikes, uneven spiky layers, choppy layers, feathered ends, punk hairstyle, heavily textured hair, individually defined hair strands::, right side half bang::, 2::white eye, sharp eye, slightly upturned eye, narrow eye::, 2::bloodshot eye::, sharp teeth, fitted red heart-shaped eye patch covering right eye, thin black elastic strap around the head, two small silver hoop earrings,",
    "negative": "",
    "id": "my80e2rm",
@@ -100,6 +89,17 @@
    "intro": "재낭해 | 남성 | 187cm\n\n#마초 #테토 #백포도향",
    "gallery": [],
    "img": "images/1798506899882-k7gw7.png"
+  },
+  {
+   "prompt": "boy, solo, -2::aged up::, bishounen, exceptionally handsome man, 2::slim build, slender::, 1.3::pale skin::, 1.1::cool toned skin::, 3::androgynous beauty::, sharp delicate facial features, refined face, sharp jawline, 0.9::small face::, 0.4::big eyes::, closed mouth,  \n\n2::muted pink eyes::, -1::sanpaku::, sharp eyes, 1.8::cat-likes eyes::, 0.8::tsurime::, 0.9::narrow eyes::, 0.5::round eyes::, long eyeline, 2::long eyelashes::, 1.3::aegyo sal::, 1.2::faintly flushed eyelids::, 0.7::soft blush::, \n\nblack hair, 4::long straight back hair::, 2::one long thick high side ponytail on left side::, 1.5::side ponytail tied with a soft purple ribbon::, long flowing ribbon tails, 1.5::blunt bangs, straight bangs::, finely separated bangs, neatly trimmed bangs, -2::sidelocks, exposed forehead, only ponytail, no back hair::,\n\n1.5::single snaggletooth::, slightly protruding canine,",
+   "negative": "",
+   "id": "my81f45d",
+   "title": "신헤아",
+   "cat": "MALE",
+   "outfit": "",
+   "intro": "신헤아 | 남성 | 170cm\n\n#아방 #햇살 #라즈베리향",
+   "gallery": [],
+   "img": "images/1798508335862-rmfuz.png"
   },
   {
    "prompt": "boy, solo, -1::aged up::, bishounen, exceptionally handsome man, 2.7::androgynous beauty::, slim build, 1.4::pale skin::, 1.1::cool-toned skin::, delicate facial features, refined face, slightly narrow face, sharp jawline, 1.4::small face, short nose::, 0.8::big eyes::, sharp teeth, \n\n2::crazy smile::, 0.6::smirk::, \n\n1.5::long vivid cool-mint hair::, 1.8::cool blue-toned hair::, 0.8::muted hair::, 0.5::messy hair::, 0.1::layered hair::, 1.8::straight hair, long sidelocks::, 1.8::6:4 parted bangs, very long side-swept bangs::, 1.8::big single hair intake, only one hair intake::, 0.8::-1::forehead::, \n\n2::glowing vivid skyblue eyes::, 0.7::tsurime::, 1::sanpaku::, 3::three x-mark stitched with right eye::, 1::uneven right eyes::, 1.1::aegyo sal::, 1.2::faintly flushed eyelids::, 2::long eyelashes::,",
